@@ -1,16 +1,16 @@
 {
   "meta": {
-    "app_version": "26.41.1",
-    "build_number": 83827,
+    "app_version": "26.42.0",
+    "build_number": 84483,
     "protocol_version": 11
   },
   "summary": {
-    "total_packets": 136,
+    "total_packets": 138,
     "total_events": 25,
-    "total_models": 150,
-    "total_features": 277,
-    "total_source_files": 217,
-    "total_log_templates": 490
+    "total_models": 153,
+    "total_features": 279,
+    "total_source_files": 220,
+    "total_log_templates": 497
   },
   "client_config": {
     "allow_message_text_with_files": false,
@@ -204,6 +204,7 @@
     "desktop-calls-history-clear-new": "std::optional<bool>",
     "desktop-calls-share-instruction": "std::optional<bool>",
     "desktop-clipboard-html-enabled": "std::optional<bool>",
+    "desktop-clipboard-rtf-enabled": "std::optional<bool>",
     "desktop-embed-video": "std::optional<bool>",
     "desktop-thorvg-enable": "std::optional<Api::OneMe::Types::PlatformEnabled>",
     "desktop-upload-url-failover": "std::optional<bool>",
@@ -247,7 +248,6 @@
     "invite-link": "std::optional<std::string>",
     "invite-long": "std::optional<std::string>",
     "invite-short": "std::optional<std::string>",
-    "join-requests": "std::optional<bool>",
     "lebedev-theme-enabled": "std::optional<bool>",
     "live-streams": "std::optional<bool>",
     "local-search-ranker": "std::optional<bool>",
@@ -295,6 +295,7 @@
     "p2p-calls-enabled": "std::optional<bool>",
     "photo-url-refresh": "std::optional<bool>",
     "photo-url-refresh-max-media-per-request": "std::optional<int64_t>",
+    "pin-navigation-highlight": "std::optional<bool>",
     "poll-ttl": "std::optional<Api::OneMe::Types::PollTtl>",
     "polls-in-channels": "std::optional<int64_t>",
     "polls-in-p2g-chats": "std::optional<int64_t>",
@@ -315,6 +316,7 @@
     "retry-transcribe-attempt": "std::optional<int64_t>",
     "retry-transcribe-timeout": "std::optional<int64_t>",
     "rooms-call-invite-miniapp-qr-code": "std::optional<bool>",
+    "rooms-call-recording-enabled": "std::optional<bool>",
     "rooms-miniapp-qr-code": "std::optional<bool>",
     "rooms-qr-auto-join": "std::optional<bool>",
     "saved-messages-aliases": "std::optional<std::vector<std::string>>",
@@ -515,6 +517,15 @@
       }
     },
     {
+      "opcode": 8,
+      "name": "Login2",
+      "handler": {
+        "class": "Core::Session::Login2::Interactor",
+        "method": "requestLogin2",
+        "source": "components/core/src/business/login2/login_2_interactor.cpp"
+      }
+    },
+    {
       "opcode": 16,
       "name": "Profile",
       "handler": {
@@ -584,9 +595,9 @@
       "opcode": 27,
       "name": "Update",
       "handler": {
-        "class": "Core::Assets::Interactor",
-        "method": "sendAssetsUpdate",
-        "source": "components/core/src/business/assets/assets_interactor.cpp"
+        "class": "Core::Assets::AssetsUpdateRequester",
+        "method": "request",
+        "source": "components/core/src/business/assets/requesters/assets_update_requester.cpp"
       }
     },
     {
@@ -596,6 +607,10 @@
     {
       "opcode": 29,
       "name": "Add"
+    },
+    {
+      "opcode": 30,
+      "name": "Sync"
     },
     {
       "opcode": 32,
@@ -696,7 +711,12 @@
     },
     {
       "opcode": 53,
-      "name": "ChatList"
+      "name": "ChatList",
+      "handler": {
+        "class": "Core::ChatList::Interactor",
+        "method": "doRequestChats",
+        "source": "components/core/src/business/chat_list/chat_list_interactor.cpp"
+      }
     },
     {
       "opcode": 54,
@@ -1444,6 +1464,8 @@
     "components/core/src/business/animoji/animoji_set_provider.cpp",
     "components/core/src/business/app_state/app_state_provider.cpp",
     "components/core/src/business/assets/assets_interactor.cpp",
+    "components/core/src/business/assets/requesters/assets_sync_requester.cpp",
+    "components/core/src/business/assets/requesters/assets_update_requester.cpp",
     "components/core/src/business/attachment/attachment_url_interactor.cpp",
     "components/core/src/business/attachment/attachment_url_updater.cpp",
     "components/core/src/business/attachment_uploader/attachment_uploader.cpp",
@@ -1507,6 +1529,7 @@
     "components/core/src/business/link_handling/link_info_interactor.cpp",
     "components/core/src/business/link_handling/link_info_provider.cpp",
     "components/core/src/business/live_streams/live_streams_interactor.cpp",
+    "components/core/src/business/login2/login_2_interactor.cpp",
     "components/core/src/business/lottie/lottie_downloader.cpp",
     "components/core/src/business/message_sender/message_send_interactor.cpp",
     "components/core/src/business/messages/message_modify_interactor.cpp",
@@ -1636,6 +1659,10 @@
     ": server error: ",
     "AAC codec selected in settings but response hasn't this value",
     "API fallback URL is empty",
+    "ASSETS_SYNC request failed: type={}, code={}, error={}",
+    "ASSETS_SYNC response invalid: missing type={}",
+    "ASSETS_SYNC response invalid: results absent",
+    "ASSETS_SYNC result ignored: type absent",
     "AccountManager",
     "Add contact failed!",
     "Add contact name for {}: '{}'",
@@ -1767,6 +1794,7 @@
     "Failed to request chat media: {}",
     "Failed to request chat suggest error code={}, error={}",
     "Failed to request chats and contacts: {}",
+    "Failed to request chats for marker: {}",
     "Failed to request common chats: {}, {}",
     "Failed to request contact presence: {}, {}",
     "Failed to request folders: sync={}, error code={}, error={}",
@@ -1777,6 +1805,7 @@
     "Failed to request photos: {}, {}",
     "Failed to request presets avatar: {}, {}",
     "Failed to request profile delete state: {}, {}",
+    "Failed to request sticker sets",
     "Failed to request url for audio attachment: {}",
     "Failed to request url for upload {}: {}",
     "Failed to request url for video attachment: {}",
@@ -1824,6 +1853,7 @@
     "Incorrect event type: {}",
     "Incorrect type of session id in settings storage",
     "Incorrect type of setting value",
+    "Initial ASSETS_SYNC request failed: code={}, error={}",
     "Invalid arguments: required appId or url, not both. Fallback use appId.",
     "Invalid arguments: required appId or url.",
     "Invalid entity-org-action-ttl setting type",
@@ -1842,12 +1872,13 @@
     "Is not object",
     "Load from storage",
     "Load messages: empty; chatId: {}; msgId: {}; time: {}; forward: {}; backward: {}",
-    "Load messages: local size: {}; messages: [{},{}]; chatId: {}; msgId: {}; time {}; forward: {}; backward: {}",
+    "Load messages: local size: {}; messages: [{}...{}]; chatId: {}; msgId: {}; time {}; forward: {}; backward: {}",
     "Load reactions failed: {}",
     "Load {} name: {}",
     "Loaded recent search from storage, total: {}",
     "Logic error: a message cannot have more than one audio attachment. Ignoring",
     "Logic error: a message cannot have more than one video message attachment. Ignoring",
+    "Login2 error: code={}, error={}",
     "LoginRestorePassword send error({}): {}",
     "LoginRestorePassword: no profile in response",
     "Logout",
@@ -1913,6 +1944,7 @@
     "RestartSession",
     "Retry packet",
     "Retry packet with seq: {}",
+    "Rollback to ASSETS_UPDATE: {}",
     "SelfId not found: {}",
     "Sending presence request for {} contacts",
     "Serialize null data",
@@ -2013,7 +2045,6 @@
     "failed to remove chat",
     "failed to request a new file upload url, reporting the original upload error",
     "failed to request a new photo upload url, reporting the original upload error",
-    "failed to request sticker sets",
     "failed to send assets ('{}') update packet",
     "file upload cancelled while refreshing upload url",
     "filter for folder '{}' changed: type={}, status={}",
@@ -2051,7 +2082,6 @@
     "processCacheChats: postponed server chats {} added to chat_list",
     "processServerChats's been called before initialized; saving to process later",
     "received: chatId: {}, messages: [{},{}], from: {}; backward: {}, forward {}",
-    "received: chatId: {}, messages: empty, from: {}; backward: {}, forward {}",
     "remove folder with id={}",
     "removeAllUserComments: invalid sender id type",
     "removeAllUserMessages: invalid sender id type",
