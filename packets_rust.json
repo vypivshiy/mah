@@ -1,7 +1,7 @@
 {
   "options": {
-    "app_version": "26.42.0",
-    "build_number": 84483,
+    "app_version": "26.43.0",
+    "build_number": 85135,
     "protocol_version": 11,
     "config": {
       "allow_message_text_with_files": false,
@@ -98,7 +98,7 @@
       "name": "Api::OneMe::Packets::Log",
       "ident": "Log",
       "request": {
-        "offset": "0x4b44b0",
+        "offset": "0x4b4c60",
         "name": "Api::OneMe::Packets::Log::Parameters",
         "ident": "LogParameters",
         "fields": [
@@ -133,7 +133,7 @@
       "name": "Api::OneMe::Packets::SessionInit",
       "ident": "SessionInit",
       "request": {
-        "offset": "0x61b1c0",
+        "offset": "0x61bbc0",
         "name": "Api::OneMe::Packets::SessionInit::Payload",
         "ident": "SessionInitPayload",
         "fields": [
@@ -186,7 +186,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x61b340",
+        "offset": "0x61bd40",
         "name": "Api::OneMe::Packets::SessionInit::Response",
         "ident": "SessionInitResponse",
         "fields": [
@@ -274,7 +274,7 @@
       "name": "Api::OneMe::Packets::Auth::Login2",
       "ident": "AuthLogin2",
       "request": {
-        "offset": "0xcfad90",
+        "offset": "0xd0b9d0",
         "name": "Api::OneMe::Packets::Auth::Login2::Parameters",
         "ident": "AuthLogin2Parameters",
         "fields": [
@@ -342,7 +342,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xcfb180",
+        "offset": "0xd0bdc0",
         "name": "Api::OneMe::Packets::Auth::Login2::Response",
         "ident": "AuthLogin2Response",
         "fields": [
@@ -415,7 +415,7 @@
       "name": "Api::OneMe::Packets::Profile",
       "ident": "Profile",
       "request": {
-        "offset": "0x1385a80",
+        "offset": "0x13970a0",
         "name": "Api::OneMe::Packets::Profile::Parameters",
         "ident": "ProfileParameters",
         "fields": [
@@ -543,7 +543,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x13863f0",
+        "offset": "0x1397a10",
         "name": "Api::OneMe::Packets::Profile::Response",
         "ident": "ProfileResponse",
         "fields": [
@@ -571,7 +571,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::AuthRequest",
       "ident": "AuthRequest",
       "request": {
-        "offset": "0x83a950",
+        "offset": "0x83cab0",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthRequest::Parameters",
         "ident": "AuthRequestParameters",
         "fields": [
@@ -624,7 +624,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83dbb0",
+        "offset": "0x83fd10",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthRequest::Response",
         "ident": "AuthRequestResponse",
         "fields": [
@@ -727,7 +727,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::Auth",
       "ident": "Auth",
       "request": {
-        "offset": "0x839c50",
+        "offset": "0x83bdb0",
         "name": "Api::OneMe::Packets::Auth::OneMe::Auth::Parameters",
         "ident": "AuthParameters",
         "fields": [
@@ -780,7 +780,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83ccb0",
+        "offset": "0x83ee10",
         "name": "Api::OneMe::Packets::Auth::OneMe::Auth::Response",
         "ident": "AuthResponse",
         "fields": [
@@ -875,7 +875,7 @@
       "name": "Api::OneMe::Packets::Auth::Login",
       "ident": "AuthLogin",
       "request": {
-        "offset": "0x10b3fc0",
+        "offset": "0x10c3460",
         "name": "Api::OneMe::Packets::Auth::Login::Parameters",
         "ident": "AuthLoginParameters",
         "fields": [
@@ -1048,7 +1048,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x10b4960",
+        "offset": "0x10c3e00",
         "name": "Api::OneMe::Packets::Auth::Login::Response",
         "ident": "AuthLoginResponse",
         "fields": [
@@ -1289,7 +1289,7 @@
       "name": "Api::OneMe::Packets::Config",
       "ident": "Config",
       "request": {
-        "offset": "0xb9a980",
+        "offset": "0xba0aa0",
         "name": "Api::OneMe::Packets::Config::Parameters",
         "ident": "ConfigParameters",
         "fields": [
@@ -1372,7 +1372,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xb9ad60",
+        "offset": "0xba0e80",
         "name": "Api::OneMe::Packets::Config::Response",
         "ident": "ConfigResponse",
         "fields": [
@@ -1452,7 +1452,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::AuthConfirm",
       "ident": "AuthConfirm",
       "request": {
-        "offset": "0x83a450",
+        "offset": "0x83c5b0",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthConfirm::Parameters",
         "ident": "AuthConfirmParameters",
         "fields": [
@@ -1565,7 +1565,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83d630",
+        "offset": "0x83f790",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthConfirm::Response",
         "ident": "AuthConfirmResponse",
         "fields": [
@@ -1630,7 +1630,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1266cc0",
+        "offset": "0x1277fb0",
         "name": "Api::OneMe::Packets::Avatar::PresetAvatar::Response",
         "ident": "AvatarPresetAvatarResponse",
         "fields": [
@@ -1658,7 +1658,7 @@
       "name": "Api::OneMe::Packets::Assets::GetAsset",
       "ident": "AssetsGetAsset",
       "request": {
-        "offset": "0x910a00",
+        "offset": "0x912b60",
         "name": "Api::OneMe::Packets::Assets::GetAsset::Common::Parameters",
         "ident": "AssetsGetAssetCommonParameters",
         "fields": [
@@ -1741,7 +1741,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x9121f0",
+        "offset": "0x914350",
         "name": "Api::OneMe::Packets::Assets::GetAsset::StickerSet::Response",
         "ident": "AssetsGetAssetStickerSetResponse",
         "fields": [
@@ -1784,7 +1784,7 @@
       "name": "Api::OneMe::Packets::Assets::Update",
       "ident": "AssetsUpdate",
       "request": {
-        "offset": "0x510ef0",
+        "offset": "0x511710",
         "name": "Api::OneMe::Packets::Assets::Update::Parameters",
         "ident": "AssetsUpdateParameters",
         "fields": [
@@ -1852,7 +1852,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x511f60",
+        "offset": "0x512780",
         "name": "Api::OneMe::Packets::Assets::Update::Response",
         "ident": "AssetsUpdateResponse",
         "fields": [
@@ -2058,7 +2058,7 @@
       "name": "Api::OneMe::Packets::Assets::GetByIds",
       "ident": "AssetsGetByIds",
       "request": {
-        "offset": "0x910d50",
+        "offset": "0x912eb0",
         "name": "Api::OneMe::Packets::Assets::GetByIds::Common::Parameters",
         "ident": "AssetsGetByIdsCommonParameters",
         "fields": [
@@ -2096,7 +2096,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x911910",
+        "offset": "0x913a70",
         "name": "Api::OneMe::Packets::Assets::GetByIds::AnimojiSet::Response",
         "ident": "AssetsGetByIdsAnimojiSetResponse",
         "fields": [
@@ -2124,7 +2124,7 @@
       "name": "Api::OneMe::Packets::Assets::Add",
       "ident": "AssetsAdd",
       "request": {
-        "offset": "0x910760",
+        "offset": "0x9128c0",
         "name": "Api::OneMe::Packets::Assets::Add::Parameters",
         "ident": "AssetsAddParameters",
         "fields": [
@@ -2162,7 +2162,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x911550",
+        "offset": "0x9136b0",
         "name": "Api::OneMe::Packets::Assets::Add::Response",
         "ident": "AssetsAddResponse",
         "fields": [
@@ -2205,7 +2205,7 @@
       "name": "Api::OneMe::Packets::Assets::Sync",
       "ident": "AssetsSync",
       "request": {
-        "offset": "0x5aee20",
+        "offset": "0x5af820",
         "name": "Api::OneMe::Packets::Assets::Sync::Parameters",
         "ident": "AssetsSyncParameters",
         "fields": [
@@ -2258,7 +2258,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x5afb80",
+        "offset": "0x5b0580",
         "name": "Api::OneMe::Packets::Assets::Sync::Response",
         "ident": "AssetsSyncResponse",
         "fields": [
@@ -2286,7 +2286,7 @@
       "name": "Api::OneMe::Packets::Contact::ContactInfo",
       "ident": "ContactInfo",
       "request": {
-        "offset": "0xa14820",
+        "offset": "0xa168f0",
         "name": "Api::OneMe::Packets::Contact::ContactInfo::Parameters",
         "ident": "ContactInfoParameters",
         "fields": [
@@ -2339,7 +2339,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa16260",
+        "offset": "0xa18330",
         "name": "Api::OneMe::Packets::Contact::ContactInfo::Response",
         "ident": "ContactInfoResponse",
         "fields": [
@@ -2367,7 +2367,7 @@
       "name": "Api::OneMe::Packets::Contact::ContactUpdate",
       "ident": "ContactUpdate",
       "request": {
-        "offset": "0xbd9800",
+        "offset": "0xbdfb40",
         "name": "Api::OneMe::Packets::Contact::ContactUpdate::Parameters",
         "ident": "ContactUpdateParameters",
         "fields": [
@@ -2435,7 +2435,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xbd9e90",
+        "offset": "0xbe01d0",
         "name": "Api::OneMe::Packets::Contact::ContactUpdate::Response",
         "ident": "ContactUpdateResponse",
         "fields": [
@@ -2463,7 +2463,7 @@
       "name": "Api::OneMe::Packets::Contact::Presence",
       "ident": "ContactPresence",
       "request": {
-        "offset": "0xbe9020",
+        "offset": "0xbef360",
         "name": "Api::OneMe::Packets::Contact::Presence::Parameters",
         "ident": "ContactPresenceParameters",
         "fields": [
@@ -2486,7 +2486,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xbe91b0",
+        "offset": "0xbef4f0",
         "name": "Api::OneMe::Packets::Contact::Presence::Response",
         "ident": "ContactPresenceResponse",
         "fields": [
@@ -2536,7 +2536,7 @@
       "name": "Api::OneMe::Packets::Contact::ContactList",
       "ident": "ContactList",
       "request": {
-        "offset": "0x510d90",
+        "offset": "0x5115b0",
         "name": "Api::OneMe::Packets::Contact::ContactList::Parameters",
         "ident": "ContactListParameters",
         "fields": [
@@ -2589,7 +2589,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x511d10",
+        "offset": "0x512530",
         "name": "Api::OneMe::Packets::Contact::ContactList::Response",
         "ident": "ContactListResponse",
         "fields": [
@@ -2617,7 +2617,7 @@
       "name": "Api::OneMe::Packets::Contact::ContactPhotos",
       "ident": "ContactPhotos",
       "request": {
-        "offset": "0x12c4e40",
+        "offset": "0x12d6490",
         "name": "Api::OneMe::Packets::Contact::ContactPhotos::Parameters",
         "ident": "ContactPhotosParameters",
         "fields": [
@@ -2670,7 +2670,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x12c56c0",
+        "offset": "0x12d6d10",
         "name": "Api::OneMe::Packets::Contact::ContactPhotos::Response",
         "ident": "ContactPhotosResponse",
         "fields": [
@@ -2728,7 +2728,7 @@
       "name": "Api::OneMe::Packets::Contact::ContactCreate",
       "ident": "ContactCreate",
       "request": {
-        "offset": "0xbd9530",
+        "offset": "0xbdf870",
         "name": "Api::OneMe::Packets::Contact::ContactCreate::Parameters",
         "ident": "ContactCreateParameters",
         "fields": [
@@ -2781,7 +2781,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xbd9c90",
+        "offset": "0xbdffd0",
         "name": "Api::OneMe::Packets::Contact::ContactCreate::Response",
         "ident": "ContactCreateResponse",
         "fields": [
@@ -2824,7 +2824,7 @@
       "name": "Api::OneMe::Packets::Contact::RemoveContactPhoto",
       "ident": "ContactRemoveContactPhoto",
       "request": {
-        "offset": "0x12c5050",
+        "offset": "0x12d66a0",
         "name": "Api::OneMe::Packets::Contact::RemoveContactPhoto::Parameters",
         "ident": "ContactRemoveContactPhotoParameters",
         "fields": [
@@ -2847,7 +2847,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x12c5910",
+        "offset": "0x12d6f60",
         "name": "Api::OneMe::Packets::Contact::RemoveContactPhoto::Response",
         "ident": "ContactRemoveContactPhotoResponse",
         "fields": [
@@ -2875,7 +2875,7 @@
       "name": "Api::OneMe::Packets::Contact::ContactByPhone",
       "ident": "ContactByPhone",
       "request": {
-        "offset": "0xbd9320",
+        "offset": "0xbdf660",
         "name": "Api::OneMe::Packets::Contact::ContactByPhone::Parameters",
         "ident": "ContactByPhoneParameters",
         "fields": [
@@ -2898,7 +2898,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xbd9aa0",
+        "offset": "0xbdfde0",
         "name": "Api::OneMe::Packets::Contact::ContactByPhone::Response",
         "ident": "ContactByPhoneResponse",
         "fields": [
@@ -2926,7 +2926,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatInfo",
       "ident": "ChatInfo",
       "request": {
-        "offset": "0xab0560",
+        "offset": "0xab59e0",
         "name": "Api::OneMe::Packets::Chat::ChatInfo::Parameters",
         "ident": "ChatInfoParameters",
         "fields": [
@@ -2949,7 +2949,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xab0610",
+        "offset": "0xab5a90",
         "name": "Api::OneMe::Packets::Chat::ChatInfo::Response",
         "ident": "ChatInfoResponse",
         "fields": [
@@ -2977,7 +2977,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatHistory",
       "ident": "ChatHistory",
       "request": {
-        "offset": "0xa85700",
+        "offset": "0xa8ab80",
         "name": "Api::OneMe::Packets::Chat::ChatHistory::Parameters",
         "ident": "ChatHistoryParameters",
         "fields": [
@@ -3105,7 +3105,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa85c90",
+        "offset": "0xa8b110",
         "name": "Api::OneMe::Packets::Chat::ChatHistory::Response",
         "ident": "ChatHistoryResponse",
         "fields": [
@@ -3133,7 +3133,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatMark",
       "ident": "ChatMark",
       "request": {
-        "offset": "0xa67c40",
+        "offset": "0xa6d0c0",
         "name": "Api::OneMe::Packets::Chat::ChatMark::Parameters",
         "ident": "ChatMarkParameters",
         "fields": [
@@ -3201,7 +3201,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa67ef0",
+        "offset": "0xa6d370",
         "name": "Api::OneMe::Packets::Chat::ChatMark::Response",
         "ident": "ChatMarkResponse",
         "fields": [
@@ -3244,7 +3244,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatMedia",
       "ident": "ChatMedia",
       "request": {
-        "offset": "0xb08120",
+        "offset": "0xb0e220",
         "name": "Api::OneMe::Packets::Chat::ChatMedia::Parameters",
         "ident": "ChatMediaParameters",
         "fields": [
@@ -3357,7 +3357,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xb085b0",
+        "offset": "0xb0e6b0",
         "name": "Api::OneMe::Packets::Chat::ChatMedia::Response",
         "ident": "ChatMediaResponse",
         "fields": [
@@ -3445,7 +3445,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatDelete",
       "ident": "ChatDelete",
       "request": {
-        "offset": "0x1295000",
+        "offset": "0x12a62f0",
         "name": "Api::OneMe::Packets::Chat::ChatDelete::Parameters",
         "ident": "ChatDeleteParameters",
         "fields": [
@@ -3510,7 +3510,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatList",
       "ident": "ChatList",
       "request": {
-        "offset": "0xae1a40",
+        "offset": "0xae6eb0",
         "name": "Api::OneMe::Packets::Chat::ChatList::Parameters",
         "ident": "ChatListParameters",
         "fields": [
@@ -3533,7 +3533,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xae1c30",
+        "offset": "0xae70a0",
         "name": "Api::OneMe::Packets::Chat::ChatList::Response",
         "ident": "ChatListResponse",
         "fields": [
@@ -3576,7 +3576,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatClear",
       "ident": "ChatClear",
       "request": {
-        "offset": "0x1294d60",
+        "offset": "0x12a6050",
         "name": "Api::OneMe::Packets::Chat::ChatClear::Parameters",
         "ident": "ChatClearParameters",
         "fields": [
@@ -3641,7 +3641,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatUpdate",
       "ident": "ChatUpdate",
       "request": {
-        "offset": "0x5109b0",
+        "offset": "0x5111d0",
         "name": "Api::OneMe::Packets::Chat::ChatUpdate::Parameters",
         "ident": "ChatUpdateParameters",
         "fields": [
@@ -3851,7 +3851,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x511c60",
+        "offset": "0x512480",
         "name": "Api::OneMe::Packets::Chat::ChatUpdate::Response",
         "ident": "ChatUpdateResponse",
         "fields": [
@@ -3879,7 +3879,7 @@
       "name": "Api::OneMe::Packets::Chat::CheckLink",
       "ident": "ChatCheckLink",
       "request": {
-        "offset": "0x128d2c0",
+        "offset": "0x129e5b0",
         "name": "Api::OneMe::Packets::Chat::CheckLink::Parameters",
         "ident": "ChatCheckLinkParameters",
         "fields": [
@@ -3917,7 +3917,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x128d510",
+        "offset": "0x129e800",
         "name": "Api::OneMe::Packets::Chat::CheckLink::Response",
         "ident": "ChatCheckLinkResponse",
         "fields": [
@@ -3945,7 +3945,7 @@
       "name": "Api::OneMe::Packets::Chat::Join",
       "ident": "ChatJoin",
       "request": {
-        "offset": "0x696f70",
+        "offset": "0x697b30",
         "name": "Api::OneMe::Packets::Chat::Join::Parameters",
         "ident": "ChatJoinParameters",
         "fields": [
@@ -3983,7 +3983,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1328720",
+        "offset": "0x1339d40",
         "name": "Api::OneMe::Packets::Chat::Join::Response",
         "ident": "ChatJoinResponse",
         "fields": [
@@ -4011,7 +4011,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatLeave",
       "ident": "ChatLeave",
       "request": {
-        "offset": "0x1295230",
+        "offset": "0x12a6520",
         "name": "Api::OneMe::Packets::Chat::ChatLeave::Parameters",
         "ident": "ChatLeaveParameters",
         "fields": [
@@ -4034,7 +4034,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1295600",
+        "offset": "0x12a68f0",
         "name": "Api::OneMe::Packets::Chat::ChatLeave::Response",
         "ident": "ChatLeaveResponse",
         "fields": [
@@ -4062,7 +4062,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatMembers",
       "ident": "ChatMembers",
       "request": {
-        "offset": "0x9d9f00",
+        "offset": "0x9dbfd0",
         "name": "Api::OneMe::Packets::Chat::ChatMembers::Parameters",
         "ident": "ChatMembersParameters",
         "fields": [
@@ -4145,7 +4145,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x9da800",
+        "offset": "0x9dc8d0",
         "name": "Api::OneMe::Packets::Chat::ChatMembers::Response",
         "ident": "ChatMembersResponse",
         "fields": [
@@ -4188,7 +4188,7 @@
       "name": "Api::OneMe::Packets::Search::Public",
       "ident": "SearchPublic",
       "request": {
-        "offset": "0x1025800",
+        "offset": "0x1034ca0",
         "name": "Api::OneMe::Packets::Search::Public::Parameters",
         "ident": "SearchPublicParameters",
         "fields": [
@@ -4256,7 +4256,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1026690",
+        "offset": "0x1035b30",
         "name": "Api::OneMe::Packets::Search::Public::Response",
         "ident": "SearchPublicResponse",
         "fields": [
@@ -4329,7 +4329,7 @@
       "name": "Api::OneMe::Packets::Chat::PersonalConfig",
       "ident": "ChatPersonalConfig",
       "request": {
-        "offset": "0x1295400",
+        "offset": "0x12a66f0",
         "name": "Api::OneMe::Packets::Chat::PersonalConfig::Parameters",
         "ident": "ChatPersonalConfigParameters",
         "fields": [
@@ -4367,7 +4367,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x12957b0",
+        "offset": "0x12a6aa0",
         "name": "Api::OneMe::Packets::Chat::PersonalConfig::Response",
         "ident": "ChatPersonalConfigResponse",
         "fields": [
@@ -4395,7 +4395,7 @@
       "name": "Api::OneMe::Packets::LiveStream::LiveStreamInfo",
       "ident": "LiveStreamInfo",
       "request": {
-        "offset": "0xcef190",
+        "offset": "0xcffdd0",
         "name": "Api::OneMe::Packets::LiveStream::LiveStreamInfo::Parameters",
         "ident": "LiveStreamInfoParameters",
         "fields": [
@@ -4418,7 +4418,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xcef360",
+        "offset": "0xcfffa0",
         "name": "Api::OneMe::Packets::LiveStream::LiveStreamInfo::Response",
         "ident": "LiveStreamInfoResponse",
         "fields": [
@@ -4446,7 +4446,7 @@
       "name": "Api::OneMe::Packets::Messaging::Send",
       "ident": "MessagingSend",
       "request": {
-        "offset": "0xa51cb0",
+        "offset": "0xa53d80",
         "name": "Api::OneMe::Packets::Messaging::Send::Parameters",
         "ident": "MessagingSendParameters",
         "fields": [
@@ -4574,7 +4574,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa51fc0",
+        "offset": "0xa54090",
         "name": "Api::OneMe::Packets::Messaging::Send::Response",
         "ident": "MessagingSendResponse",
         "fields": [
@@ -4677,7 +4677,7 @@
       "name": "Api::OneMe::Packets::Typing::Send",
       "ident": "TypingSend",
       "request": {
-        "offset": "0x1216140",
+        "offset": "0x1227400",
         "name": "Api::OneMe::Packets::Typing::Send::Parameters",
         "ident": "TypingSendParameters",
         "fields": [
@@ -4727,7 +4727,7 @@
       "name": "Api::OneMe::Packets::Messaging::Delete",
       "ident": "MessagingDelete",
       "request": {
-        "offset": "0x1330ec0",
+        "offset": "0x13424e0",
         "name": "Api::OneMe::Packets::Messaging::Delete::Parameters",
         "ident": "MessagingDeleteParameters",
         "fields": [
@@ -4825,7 +4825,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x13317c0",
+        "offset": "0x1342de0",
         "name": "Api::OneMe::Packets::Messaging::Delete::Response",
         "ident": "MessagingDeleteResponse",
         "fields": [
@@ -4898,7 +4898,7 @@
       "name": "Api::OneMe::Packets::Messaging::Edit",
       "ident": "MessagingEdit",
       "request": {
-        "offset": "0xd1ef20",
+        "offset": "0xd2fb60",
         "name": "Api::OneMe::Packets::Messaging::Edit::Parameters",
         "ident": "MessagingEditParameters",
         "fields": [
@@ -5012,7 +5012,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xd1ffd0",
+        "offset": "0xd30c10",
         "name": "Api::OneMe::Packets::Messaging::Edit::Response",
         "ident": "MessagingEditResponse",
         "fields": [
@@ -5040,7 +5040,7 @@
       "name": "Api::OneMe::Packets::Search::Chat",
       "ident": "SearchChat",
       "request": {
-        "offset": "0x1025680",
+        "offset": "0x1034b20",
         "name": "Api::OneMe::Packets::Search::Chat::Parameters",
         "ident": "SearchChatParameters",
         "fields": [
@@ -5093,7 +5093,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x10264a0",
+        "offset": "0x1035940",
         "name": "Api::OneMe::Packets::Search::Chat::Response",
         "ident": "SearchChatResponse",
         "fields": [
@@ -5203,7 +5203,7 @@
       "name": "Api::OneMe::Packets::Calls::VideoChatEdit",
       "ident": "CallsVideoChatEdit",
       "request": {
-        "offset": "0x511070",
+        "offset": "0x511890",
         "name": "Api::OneMe::Packets::Calls::VideoChatEdit::Parameters",
         "ident": "CallsVideoChatEditParameters",
         "fields": [
@@ -5298,7 +5298,7 @@
       "name": "Api::OneMe::Packets::Messaging::MsgGet",
       "ident": "MessagingMsgGet",
       "request": {
-        "offset": "0xa85b40",
+        "offset": "0xa8afc0",
         "name": "Api::OneMe::Packets::Messaging::MsgGet::Parameters",
         "ident": "MessagingMsgGetParameters",
         "fields": [
@@ -5351,7 +5351,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa85e50",
+        "offset": "0xa8b2d0",
         "name": "Api::OneMe::Packets::Messaging::MsgGet::Response",
         "ident": "MessagingMsgGetResponse",
         "fields": [
@@ -5379,7 +5379,7 @@
       "name": "Api::OneMe::Packets::Search::Message::Touch",
       "ident": "SearchMessageTouch",
       "request": {
-        "offset": "0xd399f0",
+        "offset": "0xd4a630",
         "name": "Api::OneMe::Packets::Search::Message::Touch::Parameters",
         "ident": "SearchMessageTouchParameters",
         "fields": [
@@ -5414,7 +5414,7 @@
       "name": "Api::OneMe::Packets::Search::Message",
       "ident": "SearchMessage",
       "request": {
-        "offset": "0xd39750",
+        "offset": "0xd4a390",
         "name": "Api::OneMe::Packets::Search::Message::Parameters",
         "ident": "SearchMessageParameters",
         "fields": [
@@ -5482,7 +5482,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xd39cc0",
+        "offset": "0xd4a900",
         "name": "Api::OneMe::Packets::Search::Message::Response",
         "ident": "SearchMessageResponse",
         "fields": [
@@ -5555,7 +5555,7 @@
       "name": "Api::OneMe::Packets::Chat::MsgGetStat",
       "ident": "ChatMsgGetStat",
       "request": {
-        "offset": "0xd4dcb0",
+        "offset": "0xd5e8f0",
         "name": "Api::OneMe::Packets::Chat::MsgGetStat::Parameters",
         "ident": "ChatMsgGetStatParameters",
         "fields": [
@@ -5593,7 +5593,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xd4dea0",
+        "offset": "0xd5eae0",
         "name": "Api::OneMe::Packets::Chat::MsgGetStat::Response",
         "ident": "ChatMsgGetStatResponse",
         "fields": [
@@ -5643,7 +5643,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatSubscribe",
       "ident": "ChatSubscribe",
       "request": {
-        "offset": "0x127f110",
+        "offset": "0x1290400",
         "name": "Api::OneMe::Packets::Chat::ChatSubscribe::Parameters",
         "ident": "ChatSubscribeParameters",
         "fields": [
@@ -5708,7 +5708,7 @@
       "name": "Api::OneMe::Packets::Calls::VideoChatStart",
       "ident": "CallsVideoChatStart",
       "request": {
-        "offset": "0xa15620",
+        "offset": "0xa176f0",
         "name": "Api::OneMe::Packets::Calls::VideoChatStart::Parameters",
         "ident": "CallsVideoChatStartParameters",
         "fields": [
@@ -5791,7 +5791,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa16c40",
+        "offset": "0xa18d10",
         "name": "Api::OneMe::Packets::Calls::VideoChatStart::Response",
         "ident": "CallsVideoChatStartResponse",
         "fields": [
@@ -5849,7 +5849,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatMembersUpdate",
       "ident": "ChatMembersUpdate",
       "request": {
-        "offset": "0x9da0e0",
+        "offset": "0x9dc1b0",
         "name": "Api::OneMe::Packets::Chat::ChatMembersUpdate::Parameters",
         "ident": "ChatMembersUpdateParameters",
         "fields": [
@@ -6007,7 +6007,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x9da900",
+        "offset": "0x9dc9d0",
         "name": "Api::OneMe::Packets::Chat::ChatMembersUpdate::Response",
         "ident": "ChatMembersUpdateResponse",
         "fields": [
@@ -6050,7 +6050,7 @@
       "name": "Api::OneMe::Packets::Calls::VideoChatStartActive",
       "ident": "CallsVideoChatStartActive",
       "request": {
-        "offset": "0xa15ad0",
+        "offset": "0xa17ba0",
         "name": "Api::OneMe::Packets::Calls::VideoChatStartActive::Parameters",
         "ident": "CallsVideoChatStartActiveParameters",
         "fields": [
@@ -6133,7 +6133,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa16ee0",
+        "offset": "0xa18fb0",
         "name": "Api::OneMe::Packets::Calls::VideoChatStartActive::Response",
         "ident": "CallsVideoChatStartActiveResponse",
         "fields": [
@@ -6206,7 +6206,7 @@
       "name": "Api::OneMe::Packets::Calls::VideoChatHistory",
       "ident": "CallsVideoChatHistory",
       "request": {
-        "offset": "0xa14ee0",
+        "offset": "0xa16fb0",
         "name": "Api::OneMe::Packets::Calls::VideoChatHistory::Parameters",
         "ident": "CallsVideoChatHistoryParameters",
         "fields": [
@@ -6259,7 +6259,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa166c0",
+        "offset": "0xa18790",
         "name": "Api::OneMe::Packets::Calls::VideoChatHistory::Response",
         "ident": "CallsVideoChatHistoryResponse",
         "fields": [
@@ -6332,7 +6332,7 @@
       "name": "Api::OneMe::Packets::Attachments::PhotoUpload",
       "ident": "AttachmentsPhotoUpload",
       "request": {
-        "offset": "0x94b710",
+        "offset": "0x94d870",
         "name": "Api::OneMe::Packets::Attachments::PhotoUpload::Parameters",
         "ident": "AttachmentsPhotoUploadParameters",
         "fields": [
@@ -6370,7 +6370,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x94c5d0",
+        "offset": "0x94e730",
         "name": "Api::OneMe::Packets::Attachments::PhotoUpload::Response",
         "ident": "AttachmentsPhotoUploadResponse",
         "fields": [
@@ -6413,7 +6413,7 @@
       "name": "Api::OneMe::Packets::Attachments::VideoUpload",
       "ident": "AttachmentsVideoUpload",
       "request": {
-        "offset": "0x511260",
+        "offset": "0x511a80",
         "name": "Api::OneMe::Packets::Attachments::VideoUpload::Parameters",
         "ident": "AttachmentsVideoUploadParameters",
         "fields": [
@@ -6466,7 +6466,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x5121d0",
+        "offset": "0x5129f0",
         "name": "Api::OneMe::Packets::Attachments::VideoUpload::Response",
         "ident": "AttachmentsVideoUploadResponse",
         "fields": [
@@ -6509,7 +6509,7 @@
       "name": "Api::OneMe::Packets::Attachments::VideoPlay",
       "ident": "AttachmentsVideoPlay",
       "request": {
-        "offset": "0x94b9d0",
+        "offset": "0x94db30",
         "name": "Api::OneMe::Packets::Attachments::VideoPlay::Parameters",
         "ident": "AttachmentsVideoPlayParameters",
         "fields": [
@@ -6607,7 +6607,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x94c9a0",
+        "offset": "0x94eb00",
         "name": "Api::OneMe::Packets::Attachments::VideoPlay::Response",
         "ident": "AttachmentsVideoPlayResponse",
         "fields": [
@@ -6830,7 +6830,7 @@
       "name": "Api::OneMe::Packets::Calls::VideoChatCreateJoinLink",
       "ident": "CallsVideoChatCreateJoinLink",
       "request": {
-        "offset": "0xa14a90",
+        "offset": "0xa16b60",
         "name": "Api::OneMe::Packets::Calls::VideoChatCreateJoinLink::Parameters",
         "ident": "CallsVideoChatCreateJoinLinkParameters",
         "fields": [
@@ -6853,7 +6853,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa16420",
+        "offset": "0xa184f0",
         "name": "Api::OneMe::Packets::Calls::VideoChatCreateJoinLink::Response",
         "ident": "CallsVideoChatCreateJoinLinkResponse",
         "fields": [
@@ -6881,7 +6881,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatPinSetVisibility",
       "ident": "ChatPinSetVisibility",
       "request": {
-        "offset": "0xa6c8c0",
+        "offset": "0xa71d40",
         "name": "Api::OneMe::Packets::Chat::ChatPinSetVisibility::Parameters",
         "ident": "ChatPinSetVisibilityParameters",
         "fields": [
@@ -6919,7 +6919,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa6cbd0",
+        "offset": "0xa72050",
         "name": "Api::OneMe::Packets::Chat::ChatPinSetVisibility::Response",
         "ident": "ChatPinSetVisibilityResponse",
         "fields": [
@@ -6947,7 +6947,7 @@
       "name": "Api::OneMe::Packets::Attachments::FileUpload",
       "ident": "AttachmentsFileUpload",
       "request": {
-        "offset": "0x94b560",
+        "offset": "0x94d6c0",
         "name": "Api::OneMe::Packets::Attachments::FileUpload::Parameters",
         "ident": "AttachmentsFileUploadParameters",
         "fields": [
@@ -6970,7 +6970,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x94c380",
+        "offset": "0x94e4e0",
         "name": "Api::OneMe::Packets::Attachments::FileUpload::Response",
         "ident": "AttachmentsFileUploadResponse",
         "fields": [
@@ -6998,7 +6998,7 @@
       "name": "Api::OneMe::Packets::Attachments::FileDownload",
       "ident": "AttachmentsFileDownload",
       "request": {
-        "offset": "0x94b310",
+        "offset": "0x94d470",
         "name": "Api::OneMe::Packets::Attachments::FileDownload::Parameters",
         "ident": "AttachmentsFileDownloadParameters",
         "fields": [
@@ -7066,7 +7066,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x94c160",
+        "offset": "0x94e2c0",
         "name": "Api::OneMe::Packets::Attachments::FileDownload::Response",
         "ident": "AttachmentsFileDownloadResponse",
         "fields": [
@@ -7109,7 +7109,7 @@
       "name": "Api::OneMe::Packets::LinkInfo",
       "ident": "LinkInfo",
       "request": {
-        "offset": "0xce2c70",
+        "offset": "0xcf38b0",
         "name": "Api::OneMe::Packets::LinkInfo::Parameters",
         "ident": "LinkInfoParameters",
         "fields": [
@@ -7132,7 +7132,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xce2d30",
+        "offset": "0xcf3970",
         "name": "Api::OneMe::Packets::LinkInfo::Response",
         "ident": "LinkInfoResponse",
         "fields": [
@@ -7250,7 +7250,7 @@
       "name": "Api::OneMe::Packets::Comments::GetCommentsUpdates",
       "ident": "CommentsGetCommentsUpdates",
       "request": {
-        "offset": "0xb34710",
+        "offset": "0xb3a810",
         "name": "Api::OneMe::Packets::Comments::GetCommentsUpdates::Parameters",
         "ident": "CommentsGetCommentsUpdatesParameters",
         "fields": [
@@ -7288,7 +7288,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xb34910",
+        "offset": "0xb3aa10",
         "name": "Api::OneMe::Packets::Comments::GetCommentsUpdates::Response",
         "ident": "CommentsGetCommentsUpdatesResponse",
         "fields": [
@@ -7316,7 +7316,7 @@
       "name": "Api::OneMe::Packets::Messaging::DeleteUserMessages",
       "ident": "MessagingDeleteUserMessages",
       "request": {
-        "offset": "0x1331370",
+        "offset": "0x1342990",
         "name": "Api::OneMe::Packets::Messaging::DeleteUserMessages::Parameters",
         "ident": "MessagingDeleteUserMessagesParameters",
         "fields": [
@@ -7433,7 +7433,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x511ea0",
+        "offset": "0x5126c0",
         "name": "Api::OneMe::Packets::SessionsInfo::Response",
         "ident": "SessionsInfoResponse",
         "fields": [
@@ -7468,7 +7468,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x511dd0",
+        "offset": "0x5125f0",
         "name": "Api::OneMe::Packets::SessionsClose::Response",
         "ident": "SessionsCloseResponse",
         "fields": [
@@ -7496,7 +7496,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::LoginRestorePassword",
       "ident": "AuthLoginRestorePassword",
       "request": {
-        "offset": "0x83b6e0",
+        "offset": "0x83d840",
         "name": "Api::OneMe::Packets::Auth::OneMe::LoginRestorePassword::Parameters",
         "ident": "AuthLoginRestorePasswordParameters",
         "fields": [
@@ -7549,7 +7549,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83f080",
+        "offset": "0x8411e0",
         "name": "Api::OneMe::Packets::Auth::OneMe::LoginRestorePassword::Response",
         "ident": "AuthLoginRestorePasswordResponse",
         "fields": [
@@ -7614,7 +7614,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::Details2FA",
       "ident": "AuthDetails2FA",
       "request": {
-        "offset": "0x88ba20",
+        "offset": "0x88db80",
         "name": "Api::OneMe::Packets::Auth::OneMe::Details2FA::Parameters",
         "ident": "AuthDetails2FAParameters",
         "fields": [
@@ -7637,7 +7637,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x88cfc0",
+        "offset": "0x88f120",
         "name": "Api::OneMe::Packets::Auth::OneMe::Details2FA::Response",
         "ident": "AuthDetails2FAResponse",
         "fields": [
@@ -7665,7 +7665,7 @@
       "name": "Api::OneMe::Packets::ExternalCallback",
       "ident": "ExternalCallback",
       "request": {
-        "offset": "0x12ce590",
+        "offset": "0x12dfbe0",
         "name": "Api::OneMe::Packets::ExternalCallback::Parameters",
         "ident": "ExternalCallbackParameters",
         "fields": [
@@ -7688,7 +7688,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x12ce7b0",
+        "offset": "0x12dfe00",
         "name": "Api::OneMe::Packets::ExternalCallback::Response",
         "ident": "ExternalCallbackResponse",
         "fields": [
@@ -7731,7 +7731,7 @@
       "name": "Api::OneMe::Packets::WebApp::WebAppRequestPhoneHash",
       "ident": "WebAppRequestPhoneHash",
       "request": {
-        "offset": "0x13b3990",
+        "offset": "0x13c4dc0",
         "name": "Api::OneMe::Packets::WebApp::WebAppRequestPhoneHash::Parameters",
         "ident": "WebAppRequestPhoneHashParameters",
         "fields": [
@@ -7754,7 +7754,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x13b3e90",
+        "offset": "0x13c52c0",
         "name": "Api::OneMe::Packets::WebApp::WebAppRequestPhoneHash::Response",
         "ident": "WebAppRequestPhoneHashResponse",
         "fields": [
@@ -7812,7 +7812,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::ValidatePassword",
       "ident": "AuthValidatePassword",
       "request": {
-        "offset": "0x88c350",
+        "offset": "0x88e4b0",
         "name": "Api::OneMe::Packets::Auth::OneMe::ValidatePassword::Parameters",
         "ident": "AuthValidatePasswordParameters",
         "fields": [
@@ -7862,7 +7862,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::ValidateHint",
       "ident": "AuthValidateHint",
       "request": {
-        "offset": "0x88c080",
+        "offset": "0x88e1e0",
         "name": "Api::OneMe::Packets::Auth::OneMe::ValidateHint::Parameters",
         "ident": "AuthValidateHintParameters",
         "fields": [
@@ -7912,7 +7912,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::VerifyEmail",
       "ident": "AuthVerifyEmail",
       "request": {
-        "offset": "0x83ba00",
+        "offset": "0x83db60",
         "name": "Api::OneMe::Packets::Auth::OneMe::VerifyEmail::Parameters",
         "ident": "AuthVerifyEmailParameters",
         "fields": [
@@ -7950,7 +7950,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83f5a0",
+        "offset": "0x841700",
         "name": "Api::OneMe::Packets::Auth::OneMe::VerifyEmail::Response",
         "ident": "AuthVerifyEmailResponse",
         "fields": [
@@ -8008,7 +8008,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::CheckEmail",
       "ident": "AuthCheckEmail",
       "request": {
-        "offset": "0x83ae40",
+        "offset": "0x83cfa0",
         "name": "Api::OneMe::Packets::Auth::OneMe::CheckEmail::Parameters",
         "ident": "AuthCheckEmailParameters",
         "fields": [
@@ -8046,7 +8046,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83e4c0",
+        "offset": "0x840620",
         "name": "Api::OneMe::Packets::Auth::OneMe::CheckEmail::Response",
         "ident": "AuthCheckEmailResponse",
         "fields": [
@@ -8089,7 +8089,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::Set2FA",
       "ident": "AuthSet2FA",
       "request": {
-        "offset": "0x88bce0",
+        "offset": "0x88de40",
         "name": "Api::OneMe::Packets::Auth::OneMe::Set2FA::Parameters",
         "ident": "AuthSet2FAParameters",
         "fields": [
@@ -8184,7 +8184,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::CreateTrack",
       "ident": "AuthCreateTrack",
       "request": {
-        "offset": "0x88b880",
+        "offset": "0x88d9e0",
         "name": "Api::OneMe::Packets::Auth::OneMe::CreateTrack::Parameters",
         "ident": "AuthCreateTrackParameters",
         "fields": [
@@ -8207,7 +8207,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x88cc20",
+        "offset": "0x88ed80",
         "name": "Api::OneMe::Packets::Auth::OneMe::CreateTrack::Response",
         "ident": "AuthCreateTrackResponse",
         "fields": [
@@ -8235,7 +8235,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::CheckPassword",
       "ident": "AuthCheckPassword",
       "request": {
-        "offset": "0x88b680",
+        "offset": "0x88d7e0",
         "name": "Api::OneMe::Packets::Auth::OneMe::CheckPassword::Parameters",
         "ident": "AuthCheckPasswordParameters",
         "fields": [
@@ -8273,7 +8273,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x88ca50",
+        "offset": "0x88ebb0",
         "name": "Api::OneMe::Packets::Auth::OneMe::CheckPassword::Response",
         "ident": "AuthCheckPasswordResponse",
         "fields": [
@@ -8301,7 +8301,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::LoginCheckPassword",
       "ident": "AuthLoginCheckPassword",
       "request": {
-        "offset": "0x83b110",
+        "offset": "0x83d270",
         "name": "Api::OneMe::Packets::Auth::OneMe::LoginCheckPassword::Parameters",
         "ident": "AuthLoginCheckPasswordParameters",
         "fields": [
@@ -8339,7 +8339,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83ecb0",
+        "offset": "0x840e10",
         "name": "Api::OneMe::Packets::Auth::OneMe::LoginCheckPassword::Response",
         "ident": "AuthLoginCheckPasswordResponse",
         "fields": [
@@ -8404,7 +8404,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::LoginProfileDelete",
       "ident": "AuthLoginProfileDelete",
       "request": {
-        "offset": "0x83b390",
+        "offset": "0x83d4f0",
         "name": "Api::OneMe::Packets::Auth::OneMe::LoginProfileDelete::Parameters",
         "ident": "AuthLoginProfileDeleteParameters",
         "fields": [
@@ -8442,7 +8442,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83ee90",
+        "offset": "0x840ff0",
         "name": "Api::OneMe::Packets::Auth::OneMe::LoginProfileDelete::Response",
         "ident": "AuthLoginProfileDeleteResponse",
         "fields": [
@@ -8470,7 +8470,7 @@
       "name": "Api::OneMe::Packets::Messaging::SendCallback",
       "ident": "MessagingSendCallback",
       "request": {
-        "offset": "0x9da5f0",
+        "offset": "0x9dc6c0",
         "name": "Api::OneMe::Packets::Messaging::SendCallback::Parameters",
         "ident": "MessagingSendCallbackParameters",
         "fields": [
@@ -8538,7 +8538,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x9dac30",
+        "offset": "0x9dcd00",
         "name": "Api::OneMe::Packets::Messaging::SendCallback::Response",
         "ident": "MessagingSendCallbackResponse",
         "fields": [
@@ -8611,7 +8611,7 @@
       "name": "Api::OneMe::Packets::Bot::Suspend",
       "ident": "BotSuspend",
       "request": {
-        "offset": "0x1271f20",
+        "offset": "0x1283210",
         "name": "Api::OneMe::Packets::Bot::Suspend::Parameters",
         "ident": "BotSuspendParameters",
         "fields": [
@@ -8661,7 +8661,7 @@
       "name": "Api::OneMe::Packets::Bot::ChatCommands",
       "ident": "BotChatCommands",
       "request": {
-        "offset": "0x1271d50",
+        "offset": "0x1283040",
         "name": "Api::OneMe::Packets::Bot::ChatCommands::Parameters",
         "ident": "BotChatCommandsParameters",
         "fields": [
@@ -8684,7 +8684,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1272460",
+        "offset": "0x1283750",
         "name": "Api::OneMe::Packets::Bot::ChatCommands::Response",
         "ident": "BotChatCommandsResponse",
         "fields": [
@@ -8712,7 +8712,7 @@
       "name": "Api::OneMe::Packets::Bot::BotInfo",
       "ident": "BotInfo",
       "request": {
-        "offset": "0x1271bd0",
+        "offset": "0x1282ec0",
         "name": "Api::OneMe::Packets::Bot::BotInfo::Parameters",
         "ident": "BotInfoParameters",
         "fields": [
@@ -8735,7 +8735,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x12721e0",
+        "offset": "0x12834d0",
         "name": "Api::OneMe::Packets::Bot::BotInfo::Response",
         "ident": "BotInfoResponse",
         "fields": [
@@ -8793,7 +8793,7 @@
       "name": "Api::OneMe::Packets::Calls::CallsToken",
       "ident": "CallsToken",
       "request": {
-        "offset": "0xa14420",
+        "offset": "0xa164f0",
         "name": "Api::OneMe::Packets::Calls::CallsToken::Parameters",
         "ident": "CallsTokenParameters",
         "fields": [
@@ -8816,7 +8816,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa15f30",
+        "offset": "0xa18000",
         "name": "Api::OneMe::Packets::Calls::CallsToken::Response",
         "ident": "CallsTokenResponse",
         "fields": [
@@ -8844,7 +8844,7 @@
       "name": "Api::OneMe::Packets::WebApp::WebAppInitData",
       "ident": "WebAppInitData",
       "request": {
-        "offset": "0x13b3750",
+        "offset": "0x13c4b80",
         "name": "Api::OneMe::Packets::WebApp::WebAppInitData::Parameters",
         "ident": "WebAppInitDataParameters",
         "fields": [
@@ -8897,7 +8897,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x13b3bc0",
+        "offset": "0x13c4ff0",
         "name": "Api::OneMe::Packets::WebApp::WebAppInitData::Response",
         "ident": "WebAppInitDataResponse",
         "fields": [
@@ -8940,7 +8940,7 @@
       "name": "Api::OneMe::Packets::Complain",
       "ident": "Complain",
       "request": {
-        "offset": "0xb6c1a0",
+        "offset": "0xb722a0",
         "name": "Api::OneMe::Packets::Complain::Parameters",
         "ident": "ComplainParameters",
         "fields": [
@@ -9065,7 +9065,7 @@
       "name": "Api::OneMe::Packets::ComplainReasonsGet",
       "ident": "ComplainReasonsGet",
       "request": {
-        "offset": "0xb7e220",
+        "offset": "0xb84320",
         "name": "Api::OneMe::Packets::ComplainReasonsGet::Parameters",
         "ident": "ComplainReasonsGetParameters",
         "fields": [
@@ -9088,7 +9088,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xb7e2d0",
+        "offset": "0xb843d0",
         "name": "Api::OneMe::Packets::ComplainReasonsGet::Response",
         "ident": "ComplainReasonsGetResponse",
         "fields": [
@@ -9131,7 +9131,7 @@
       "name": "Api::OneMe::Packets::Calls::History::Get",
       "ident": "CallsHistoryGet",
       "request": {
-        "offset": "0x9f3490",
+        "offset": "0x9f5560",
         "name": "Api::OneMe::Packets::Calls::History::Get::Parameters",
         "ident": "CallsHistoryGetParameters",
         "fields": [
@@ -9154,7 +9154,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x9f36f0",
+        "offset": "0x9f57c0",
         "name": "Api::OneMe::Packets::Calls::History::Get::Response",
         "ident": "CallsHistoryGetResponse",
         "fields": [
@@ -9212,7 +9212,7 @@
       "name": "Api::OneMe::Packets::Calls::History::Clear",
       "ident": "CallsHistoryClear",
       "request": {
-        "offset": "0x9f3300",
+        "offset": "0x9f53d0",
         "name": "Api::OneMe::Packets::Calls::History::Clear::Parameters",
         "ident": "CallsHistoryClearParameters",
         "fields": [
@@ -9247,7 +9247,7 @@
       "name": "Api::OneMe::Packets::Calls::VideoChatJoin",
       "ident": "CallsVideoChatJoin",
       "request": {
-        "offset": "0xa15220",
+        "offset": "0xa172f0",
         "name": "Api::OneMe::Packets::Calls::VideoChatJoin::Parameters",
         "ident": "CallsVideoChatJoinParameters",
         "fields": [
@@ -9300,7 +9300,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xa16a00",
+        "offset": "0xa18ad0",
         "name": "Api::OneMe::Packets::Calls::VideoChatJoin::Response",
         "ident": "CallsVideoChatJoinResponse",
         "fields": [
@@ -9343,7 +9343,7 @@
       "name": "Api::OneMe::Packets::Reactions::MsgReact",
       "ident": "ReactionsMsgReact",
       "request": {
-        "offset": "0x1082a70",
+        "offset": "0x1091f10",
         "name": "Api::OneMe::Packets::Reactions::MsgReact::Parameters",
         "ident": "ReactionsMsgReactParameters",
         "fields": [
@@ -9411,7 +9411,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1083290",
+        "offset": "0x1092730",
         "name": "Api::OneMe::Packets::Reactions::MsgReact::Response",
         "ident": "ReactionsMsgReactResponse",
         "fields": [
@@ -9439,7 +9439,7 @@
       "name": "Api::OneMe::Packets::Reactions::CancelReaction",
       "ident": "ReactionsCancelReaction",
       "request": {
-        "offset": "0x1082150",
+        "offset": "0x10915f0",
         "name": "Api::OneMe::Packets::Reactions::CancelReaction::Parameters",
         "ident": "ReactionsCancelReactionParameters",
         "fields": [
@@ -9492,7 +9492,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1082d00",
+        "offset": "0x10921a0",
         "name": "Api::OneMe::Packets::Reactions::CancelReaction::Response",
         "ident": "ReactionsCancelReactionResponse",
         "fields": [
@@ -9520,7 +9520,7 @@
       "name": "Api::OneMe::Packets::Reactions::GetReactions",
       "ident": "ReactionsGetReactions",
       "request": {
-        "offset": "0x696e20",
+        "offset": "0x6979e0",
         "name": "Api::OneMe::Packets::Reactions::GetReactions::Parameters",
         "ident": "ReactionsGetReactionsParameters",
         "fields": [
@@ -9573,7 +9573,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x697f50",
+        "offset": "0x698b10",
         "name": "Api::OneMe::Packets::Reactions::GetReactions::Response",
         "ident": "ReactionsGetReactionsResponse",
         "fields": [
@@ -9623,7 +9623,7 @@
       "name": "Api::OneMe::Packets::Reactions::GetDetailedReactions",
       "ident": "ReactionsGetDetailedReactions",
       "request": {
-        "offset": "0x1082500",
+        "offset": "0x10919a0",
         "name": "Api::OneMe::Packets::Reactions::GetDetailedReactions::Parameters",
         "ident": "ReactionsGetDetailedReactionsParameters",
         "fields": [
@@ -9721,7 +9721,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1083010",
+        "offset": "0x10924b0",
         "name": "Api::OneMe::Packets::Reactions::GetDetailedReactions::Response",
         "ident": "ReactionsGetDetailedReactionsResponse",
         "fields": [
@@ -9794,7 +9794,7 @@
       "name": "Api::OneMe::Packets::Chat::CommonChatList",
       "ident": "ChatCommonChatList",
       "request": {
-        "offset": "0x12b8110",
+        "offset": "0x12c9400",
         "name": "Api::OneMe::Packets::Chat::CommonChatList::Parameters",
         "ident": "ChatCommonChatListParameters",
         "fields": [
@@ -9847,7 +9847,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x12b8400",
+        "offset": "0x12c96f0",
         "name": "Api::OneMe::Packets::Chat::CommonChatList::Response",
         "ident": "ChatCommonChatListResponse",
         "fields": [
@@ -9905,7 +9905,7 @@
       "name": "Api::OneMe::Packets::ProfileDelete",
       "ident": "ProfileDelete",
       "request": {
-        "offset": "0x1385e40",
+        "offset": "0x1397460",
         "name": "Api::OneMe::Packets::ProfileDelete::Parameters",
         "ident": "ProfileDeleteParameters",
         "fields": [
@@ -9943,7 +9943,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1386590",
+        "offset": "0x1397bb0",
         "name": "Api::OneMe::Packets::ProfileDelete::Response",
         "ident": "ProfileDeleteResponse",
         "fields": [
@@ -9978,7 +9978,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1386270",
+        "offset": "0x1397890",
         "name": "Api::OneMe::Packets::GetDeleteTamUserTime::Response",
         "ident": "GetDeleteTamUserTimeResponse",
         "fields": [
@@ -10006,7 +10006,7 @@
       "name": "Api::OneMe::Packets::TranscribeMedia",
       "ident": "TranscribeMedia",
       "request": {
-        "offset": "0xb14ad0",
+        "offset": "0xb1abd0",
         "name": "Api::OneMe::Packets::TranscribeMedia::Parameters",
         "ident": "TranscribeMediaParameters",
         "fields": [
@@ -10059,7 +10059,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xb14dc0",
+        "offset": "0xb1aec0",
         "name": "Api::OneMe::Packets::TranscribeMedia::Response",
         "ident": "TranscribeMediaResponse",
         "fields": [
@@ -10102,7 +10102,7 @@
       "name": "Api::OneMe::Packets::Attachments::PhotoUrlRefresh",
       "ident": "AttachmentsPhotoUrlRefresh",
       "request": {
-        "offset": "0x9776b0",
+        "offset": "0x979810",
         "name": "Api::OneMe::Packets::Attachments::PhotoUrlRefresh::Parameters",
         "ident": "AttachmentsPhotoUrlRefreshParameters",
         "fields": [
@@ -10140,7 +10140,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x977cc0",
+        "offset": "0x979e20",
         "name": "Api::OneMe::Packets::Attachments::PhotoUrlRefresh::Response",
         "ident": "AttachmentsPhotoUrlRefreshResponse",
         "fields": [
@@ -10168,7 +10168,7 @@
       "name": "Api::OneMe::Packets::Chat::GetExternalChatRestrictions",
       "ident": "ChatGetExternalChatRestrictions",
       "request": {
-        "offset": "0x12d5790",
+        "offset": "0x12e6de0",
         "name": "Api::OneMe::Packets::Chat::GetExternalChatRestrictions::Parameters",
         "ident": "ChatGetExternalChatRestrictionsParameters",
         "fields": [
@@ -10191,7 +10191,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x12d5a80",
+        "offset": "0x12e70d0",
         "name": "Api::OneMe::Packets::Chat::GetExternalChatRestrictions::Response",
         "ident": "ChatGetExternalChatRestrictionsResponse",
         "fields": [
@@ -10219,7 +10219,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesList",
       "ident": "StoriesList",
       "request": {
-        "offset": "0x1124c60",
+        "offset": "0x1137980",
         "name": "Api::OneMe::Packets::Stories::StoriesList::Parameters",
         "ident": "StoriesListParameters",
         "fields": [
@@ -10257,7 +10257,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x11264e0",
+        "offset": "0x1139200",
         "name": "Api::OneMe::Packets::Stories::StoriesList::Response",
         "ident": "StoriesListResponse",
         "fields": [
@@ -10300,7 +10300,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesListByOwnerId",
       "ident": "StoriesListByOwnerId",
       "request": {
-        "offset": "0x1124e80",
+        "offset": "0x1137ba0",
         "name": "Api::OneMe::Packets::Stories::StoriesListByOwnerId::Parameters",
         "ident": "StoriesListByOwnerIdParameters",
         "fields": [
@@ -10323,7 +10323,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x11266f0",
+        "offset": "0x1139410",
         "name": "Api::OneMe::Packets::Stories::StoriesListByOwnerId::Response",
         "ident": "StoriesListByOwnerIdResponse",
         "fields": [
@@ -10351,7 +10351,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesGetByOwnerId",
       "ident": "StoriesGetByOwnerId",
       "request": {
-        "offset": "0x1124090",
+        "offset": "0x1136db0",
         "name": "Api::OneMe::Packets::Stories::StoriesGetByOwnerId::Parameters",
         "ident": "StoriesGetByOwnerIdParameters",
         "fields": [
@@ -10374,7 +10374,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1125a10",
+        "offset": "0x1138730",
         "name": "Api::OneMe::Packets::Stories::StoriesGetByOwnerId::Response",
         "ident": "StoriesGetByOwnerIdResponse",
         "fields": [
@@ -10417,7 +10417,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesGetStats",
       "ident": "StoriesGetStats",
       "request": {
-        "offset": "0x1124770",
+        "offset": "0x1137490",
         "name": "Api::OneMe::Packets::Stories::StoriesGetStats::Parameters",
         "ident": "StoriesGetStatsParameters",
         "fields": [
@@ -10440,7 +10440,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1126030",
+        "offset": "0x1138d50",
         "name": "Api::OneMe::Packets::Stories::StoriesGetStats::Response",
         "ident": "StoriesGetStatsResponse",
         "fields": [
@@ -10468,7 +10468,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesGetDetailedStats",
       "ident": "StoriesGetDetailedStats",
       "request": {
-        "offset": "0x1124510",
+        "offset": "0x1137230",
         "name": "Api::OneMe::Packets::Stories::StoriesGetDetailedStats::Parameters",
         "ident": "StoriesGetDetailedStatsParameters",
         "fields": [
@@ -10521,7 +10521,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1125e20",
+        "offset": "0x1138b40",
         "name": "Api::OneMe::Packets::Stories::StoriesGetDetailedStats::Response",
         "ident": "StoriesGetDetailedStatsResponse",
         "fields": [
@@ -10564,7 +10564,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesReact",
       "ident": "StoriesReact",
       "request": {
-        "offset": "0x1125300",
+        "offset": "0x1138020",
         "name": "Api::OneMe::Packets::Stories::StoriesReact::Parameters",
         "ident": "StoriesReactParameters",
         "fields": [
@@ -10617,7 +10617,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x11269d0",
+        "offset": "0x11396f0",
         "name": "Api::OneMe::Packets::Stories::StoriesReact::Response",
         "ident": "StoriesReactResponse",
         "fields": [
@@ -10645,7 +10645,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesMark",
       "ident": "StoriesMark",
       "request": {
-        "offset": "0x1125060",
+        "offset": "0x1137d80",
         "name": "Api::OneMe::Packets::Stories::StoriesMark::Parameters",
         "ident": "StoriesMarkParameters",
         "fields": [
@@ -10683,7 +10683,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1126870",
+        "offset": "0x1139590",
         "name": "Api::OneMe::Packets::Stories::StoriesMark::Response",
         "ident": "StoriesMarkResponse",
         "fields": [
@@ -10711,7 +10711,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesEdit",
       "ident": "StoriesEdit",
       "request": {
-        "offset": "0x1123e90",
+        "offset": "0x1136bb0",
         "name": "Api::OneMe::Packets::Stories::StoriesEdit::Parameters",
         "ident": "StoriesEditParameters",
         "fields": [
@@ -10749,7 +10749,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x11257d0",
+        "offset": "0x11384f0",
         "name": "Api::OneMe::Packets::Stories::StoriesEdit::Response",
         "ident": "StoriesEditResponse",
         "fields": [
@@ -10777,7 +10777,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesDelete",
       "ident": "StoriesDelete",
       "request": {
-        "offset": "0x1123cb0",
+        "offset": "0x11369d0",
         "name": "Api::OneMe::Packets::Stories::StoriesDelete::Parameters",
         "ident": "StoriesDeleteParameters",
         "fields": [
@@ -10800,7 +10800,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1125630",
+        "offset": "0x1138350",
         "name": "Api::OneMe::Packets::Stories::StoriesDelete::Response",
         "ident": "StoriesDeleteResponse",
         "fields": [
@@ -10828,7 +10828,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesHistoryGetByOwnerId",
       "ident": "StoriesHistoryGetByOwnerId",
       "request": {
-        "offset": "0x11249c0",
+        "offset": "0x11376e0",
         "name": "Api::OneMe::Packets::Stories::StoriesHistoryGetByOwnerId::Parameters",
         "ident": "StoriesHistoryGetByOwnerIdParameters",
         "fields": [
@@ -10881,7 +10881,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1126230",
+        "offset": "0x1138f50",
         "name": "Api::OneMe::Packets::Stories::StoriesHistoryGetByOwnerId::Response",
         "ident": "StoriesHistoryGetByOwnerIdResponse",
         "fields": [
@@ -10924,7 +10924,7 @@
       "name": "Api::OneMe::Packets::Stories::StoriesGetByStoryId",
       "ident": "StoriesGetByStoryId",
       "request": {
-        "offset": "0x1124290",
+        "offset": "0x1136fb0",
         "name": "Api::OneMe::Packets::Stories::StoriesGetByStoryId::Parameters",
         "ident": "StoriesGetByStoryIdParameters",
         "fields": [
@@ -10962,7 +10962,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1125c20",
+        "offset": "0x1138940",
         "name": "Api::OneMe::Packets::Stories::StoriesGetByStoryId::Response",
         "ident": "StoriesGetByStoryIdResponse",
         "fields": [
@@ -10990,7 +10990,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatLinksList",
       "ident": "ChatLinksList",
       "request": {
-        "offset": "0x1260a50",
+        "offset": "0x1271d40",
         "name": "Api::OneMe::Packets::Chat::ChatLinksList::Parameters",
         "ident": "ChatLinksListParameters",
         "fields": [
@@ -11013,7 +11013,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1260d50",
+        "offset": "0x1272040",
         "name": "Api::OneMe::Packets::Chat::ChatLinksList::Response",
         "ident": "ChatLinksListResponse",
         "fields": [
@@ -11041,7 +11041,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatLinkCreate",
       "ident": "ChatLinkCreate",
       "request": {
-        "offset": "0x1254c80",
+        "offset": "0x1265f70",
         "name": "Api::OneMe::Packets::Chat::ChatLinkCreate::Parameters",
         "ident": "ChatLinkCreateParameters",
         "fields": [
@@ -11079,7 +11079,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1255330",
+        "offset": "0x1266620",
         "name": "Api::OneMe::Packets::Chat::ChatLinkCreate::Response",
         "ident": "ChatLinkCreateResponse",
         "fields": [
@@ -11107,7 +11107,7 @@
       "name": "Api::OneMe::Packets::Chat::ChatLinkDelete",
       "ident": "ChatLinkDelete",
       "request": {
-        "offset": "0x1254ed0",
+        "offset": "0x12661c0",
         "name": "Api::OneMe::Packets::Chat::ChatLinkDelete::Parameters",
         "ident": "ChatLinkDeleteParameters",
         "fields": [
@@ -11145,7 +11145,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1255500",
+        "offset": "0x12667f0",
         "name": "Api::OneMe::Packets::Chat::ChatLinkDelete::Response",
         "ident": "ChatLinkDeleteResponse",
         "fields": [
@@ -11173,7 +11173,7 @@
       "name": "Api::OneMe::Packets::PinnedMessages::GetStates",
       "ident": "PinnedMessagesGetStates",
       "request": {
-        "offset": "0x13669b0",
+        "offset": "0x1377fd0",
         "name": "Api::OneMe::Packets::PinnedMessages::GetStates::Parameters",
         "ident": "PinnedMessagesGetStatesParameters",
         "fields": [
@@ -11196,7 +11196,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1367170",
+        "offset": "0x1378790",
         "name": "Api::OneMe::Packets::PinnedMessages::GetStates::Response",
         "ident": "PinnedMessagesGetStatesResponse",
         "fields": [
@@ -11224,7 +11224,7 @@
       "name": "Api::OneMe::Packets::PinnedMessages::Get",
       "ident": "PinnedMessagesGet",
       "request": {
-        "offset": "0x1366660",
+        "offset": "0x1377c80",
         "name": "Api::OneMe::Packets::PinnedMessages::Get::Parameters",
         "ident": "PinnedMessagesGetParameters",
         "fields": [
@@ -11322,7 +11322,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1366fb0",
+        "offset": "0x13785d0",
         "name": "Api::OneMe::Packets::PinnedMessages::Get::Response",
         "ident": "PinnedMessagesGetResponse",
         "fields": [
@@ -11350,7 +11350,7 @@
       "name": "Api::OneMe::Packets::PinnedMessages::Update",
       "ident": "PinnedMessagesUpdate",
       "request": {
-        "offset": "0x1366cb0",
+        "offset": "0x13782d0",
         "name": "Api::OneMe::Packets::PinnedMessages::Update::Parameters",
         "ident": "PinnedMessagesUpdateParameters",
         "fields": [
@@ -11433,7 +11433,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x1367300",
+        "offset": "0x1378920",
         "name": "Api::OneMe::Packets::PinnedMessages::Update::Response",
         "ident": "PinnedMessagesUpdateResponse",
         "fields": [
@@ -11461,7 +11461,7 @@
       "name": "Api::OneMe::Packets::OrgInfo",
       "ident": "OrgInfo",
       "request": {
-        "offset": "0xf90920",
+        "offset": "0xfa14e0",
         "name": "Api::OneMe::Packets::OrgInfo::Parameters",
         "ident": "OrgInfoParameters",
         "fields": [
@@ -11484,7 +11484,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xf91050",
+        "offset": "0xfa1c10",
         "name": "Api::OneMe::Packets::OrgInfo::Response",
         "ident": "OrgInfoResponse",
         "fields": [
@@ -11512,7 +11512,7 @@
       "name": "Api::OneMe::Packets::Reactions::SetChatReactions",
       "ident": "ReactionsSetChatReactions",
       "request": {
-        "offset": "0x105e650",
+        "offset": "0x106daf0",
         "name": "Api::OneMe::Packets::Reactions::SetChatReactions::Parameters",
         "ident": "ReactionsSetChatReactionsParameters",
         "fields": [
@@ -11610,7 +11610,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x105e930",
+        "offset": "0x106ddd0",
         "name": "Api::OneMe::Packets::Reactions::SetChatReactions::Response",
         "ident": "ReactionsSetChatReactionsResponse",
         "fields": [
@@ -11638,7 +11638,7 @@
       "name": "Api::OneMe::Packets::Reactions::GetChatReactions",
       "ident": "ReactionsGetChatReactions",
       "request": {
-        "offset": "0x105e590",
+        "offset": "0x106da30",
         "name": "Api::OneMe::Packets::Reactions::GetChatReactions::Parameters",
         "ident": "ReactionsGetChatReactionsParameters",
         "fields": [
@@ -11661,7 +11661,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x105e880",
+        "offset": "0x106dd20",
         "name": "Api::OneMe::Packets::Reactions::GetChatReactions::Response",
         "ident": "ReactionsGetChatReactionsResponse",
         "fields": [
@@ -11689,7 +11689,7 @@
       "name": "Api::OneMe::Packets::Assets::Remove",
       "ident": "AssetsRemove",
       "request": {
-        "offset": "0x911320",
+        "offset": "0x913480",
         "name": "Api::OneMe::Packets::Assets::Remove::Parameters",
         "ident": "AssetsRemoveParameters",
         "fields": [
@@ -11727,7 +11727,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x911cf0",
+        "offset": "0x913e50",
         "name": "Api::OneMe::Packets::Assets::Remove::Response",
         "ident": "AssetsRemoveResponse",
         "fields": [
@@ -11770,7 +11770,7 @@
       "name": "Api::OneMe::Packets::Assets::ListModify",
       "ident": "AssetsListModify",
       "request": {
-        "offset": "0x911030",
+        "offset": "0x913190",
         "name": "Api::OneMe::Packets::Assets::ListModify::Parameters",
         "ident": "AssetsListModifyParameters",
         "fields": [
@@ -11823,7 +11823,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x911ae0",
+        "offset": "0x913c40",
         "name": "Api::OneMe::Packets::Assets::ListModify::Response",
         "ident": "AssetsListModifyResponse",
         "fields": [
@@ -11866,7 +11866,7 @@
       "name": "Api::OneMe::Packets::Folders::Get",
       "ident": "FoldersGet",
       "request": {
-        "offset": "0xcb9290",
+        "offset": "0xcc32d0",
         "name": "Api::OneMe::Packets::Folders::Get::Parameters",
         "ident": "FoldersGetParameters",
         "fields": [
@@ -11889,7 +11889,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xcba0b0",
+        "offset": "0xcc4440",
         "name": "Api::OneMe::Packets::Folders::Get::Response",
         "ident": "FoldersGetResponse",
         "fields": [
@@ -11962,7 +11962,7 @@
       "name": "Api::OneMe::Packets::Folders::Update",
       "ident": "FoldersUpdate",
       "request": {
-        "offset": "0xcb9950",
+        "offset": "0xcc3990",
         "name": "Api::OneMe::Packets::Folders::Update::Parameters",
         "ident": "FoldersUpdateParameters",
         "fields": [
@@ -12075,7 +12075,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xcba610",
+        "offset": "0xcc49a0",
         "name": "Api::OneMe::Packets::Folders::Update::Response",
         "ident": "FoldersUpdateResponse",
         "fields": [
@@ -12133,7 +12133,7 @@
       "name": "Api::OneMe::Packets::Folders::Reorder",
       "ident": "FoldersReorder",
       "request": {
-        "offset": "0xcb9440",
+        "offset": "0xcc3480",
         "name": "Api::OneMe::Packets::Folders::Reorder::Parameters",
         "ident": "FoldersReorderParameters",
         "fields": [
@@ -12156,7 +12156,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xcba370",
+        "offset": "0xcc4700",
         "name": "Api::OneMe::Packets::Folders::Reorder::Response",
         "ident": "FoldersReorderResponse",
         "fields": [
@@ -12199,7 +12199,7 @@
       "name": "Api::OneMe::Packets::Folders::Delete",
       "ident": "FoldersDelete",
       "request": {
-        "offset": "0xcb9100",
+        "offset": "0xcc3140",
         "name": "Api::OneMe::Packets::Folders::Delete::Parameters",
         "ident": "FoldersDeleteParameters",
         "fields": [
@@ -12222,7 +12222,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xcb9d40",
+        "offset": "0xcc40d0",
         "name": "Api::OneMe::Packets::Folders::Delete::Response",
         "ident": "FoldersDeleteResponse",
         "fields": [
@@ -12272,7 +12272,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83e730",
+        "offset": "0x840890",
         "name": "Api::OneMe::Packets::Auth::OneMe::CreateQr::Response",
         "ident": "AuthCreateQrResponse",
         "fields": [
@@ -12345,7 +12345,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::AuthCheck",
       "ident": "AuthCheck",
       "request": {
-        "offset": "0x83a0b0",
+        "offset": "0x83c210",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthCheck::Parameters",
         "ident": "AuthCheckParameters",
         "fields": [
@@ -12368,7 +12368,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83d380",
+        "offset": "0x83f4e0",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthCheck::Response",
         "ident": "AuthCheckResponse",
         "fields": [
@@ -12396,7 +12396,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::AuthByTrack",
       "ident": "AuthByTrack",
       "request": {
-        "offset": "0x839ee0",
+        "offset": "0x83c040",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthByTrack::Parameters",
         "ident": "AuthByTrackParameters",
         "fields": [
@@ -12419,7 +12419,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83d0d0",
+        "offset": "0x83f230",
         "name": "Api::OneMe::Packets::Auth::OneMe::AuthByTrack::Response",
         "ident": "AuthByTrackResponse",
         "fields": [
@@ -12514,7 +12514,7 @@
       "name": "Api::OneMe::Packets::Auth::OneMe::CheckCall",
       "ident": "AuthCheckCall",
       "request": {
-        "offset": "0x83abd0",
+        "offset": "0x83cd30",
         "name": "Api::OneMe::Packets::Auth::OneMe::CheckCall::Parameters",
         "ident": "AuthCheckCallParameters",
         "fields": [
@@ -12537,7 +12537,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x83e1d0",
+        "offset": "0x840330",
         "name": "Api::OneMe::Packets::Auth::OneMe::CheckCall::Response",
         "ident": "AuthCheckCallResponse",
         "fields": [
@@ -12595,7 +12595,7 @@
       "name": "Api::OneMe::Packets::Suggest::ChatSuggest",
       "ident": "SuggestChatSuggest",
       "request": {
-        "offset": "0x120f1a0",
+        "offset": "0x1220470",
         "name": "Api::OneMe::Packets::Suggest::ChatSuggest::Parameters",
         "ident": "SuggestChatSuggestParameters",
         "fields": [
@@ -12648,7 +12648,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x120f480",
+        "offset": "0x1220750",
         "name": "Api::OneMe::Packets::Suggest::ChatSuggest::Response",
         "ident": "SuggestChatSuggestResponse",
         "fields": [
@@ -12691,7 +12691,7 @@
       "name": "Api::OneMe::Packets::Attachments::AudioPlay",
       "ident": "AttachmentsAudioPlay",
       "request": {
-        "offset": "0x94aff0",
+        "offset": "0x94d150",
         "name": "Api::OneMe::Packets::Attachments::AudioPlay::Parameters",
         "ident": "AttachmentsAudioPlayParameters",
         "fields": [
@@ -12759,7 +12759,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x94be90",
+        "offset": "0x94dff0",
         "name": "Api::OneMe::Packets::Attachments::AudioPlay::Response",
         "ident": "AttachmentsAudioPlayResponse",
         "fields": [
@@ -12832,7 +12832,7 @@
       "name": "Api::OneMe::Packets::Banners::BannersGet",
       "ident": "BannersGet",
       "request": {
-        "offset": "0x9c0760",
+        "offset": "0x9c2830",
         "name": "Api::OneMe::Packets::Banners::BannersGet::Parameters",
         "ident": "BannersGetParameters",
         "fields": [
@@ -12855,7 +12855,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x9c09a0",
+        "offset": "0x9c2a70",
         "name": "Api::OneMe::Packets::Banners::BannersGet::Payload",
         "ident": "BannersGetPayload",
         "fields": [
@@ -12913,7 +12913,7 @@
       "name": "Api::OneMe::Packets::Polls::SendVote",
       "ident": "PollsSendVote",
       "request": {
-        "offset": "0xe48770",
+        "offset": "0xe59330",
         "name": "Api::OneMe::Packets::Polls::SendVote::Parameters",
         "ident": "PollsSendVoteParameters",
         "fields": [
@@ -12981,7 +12981,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xe49460",
+        "offset": "0xe5a020",
         "name": "Api::OneMe::Packets::Polls::SendVote::Response",
         "ident": "PollsSendVoteResponse",
         "fields": [
@@ -13009,7 +13009,7 @@
       "name": "Api::OneMe::Packets::Polls::VotersListByAnswer",
       "ident": "PollsVotersListByAnswer",
       "request": {
-        "offset": "0xe48b30",
+        "offset": "0xe596f0",
         "name": "Api::OneMe::Packets::Polls::VotersListByAnswer::Parameters",
         "ident": "PollsVotersListByAnswerParameters",
         "fields": [
@@ -13107,7 +13107,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xe496c0",
+        "offset": "0xe5a280",
         "name": "Api::OneMe::Packets::Polls::VotersListByAnswer::Response",
         "ident": "PollsVotersListByAnswerResponse",
         "fields": [
@@ -13165,7 +13165,7 @@
       "name": "Api::OneMe::Packets::Polls::GetPollUpdates",
       "ident": "PollsGetPollUpdates",
       "request": {
-        "offset": "0xe484a0",
+        "offset": "0xe59060",
         "name": "Api::OneMe::Packets::Polls::GetPollUpdates::Parameters",
         "ident": "PollsGetPollUpdatesParameters",
         "fields": [
@@ -13203,7 +13203,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xe492d0",
+        "offset": "0xe59e90",
         "name": "Api::OneMe::Packets::Polls::GetPollUpdates::Response",
         "ident": "PollsGetPollUpdatesResponse",
         "fields": [
@@ -13250,7 +13250,7 @@
       "name": "Api::OneMe::Packets::EntityOrgInfo",
       "ident": "EntityOrgInfo",
       "request": {
-        "offset": "0xf641e0",
+        "offset": "0xf74da0",
         "name": "Api::OneMe::Packets::EntityOrgInfo::Parameters",
         "ident": "EntityOrgInfoParameters",
         "fields": [
@@ -13273,7 +13273,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0xf64910",
+        "offset": "0xf754d0",
         "name": "Api::OneMe::Packets::EntityOrgInfo::Response",
         "ident": "EntityOrgInfoResponse",
         "fields": [
@@ -13340,7 +13340,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0580",
+        "offset": "0x7d27d0",
         "name": "Api::OneMe::Packets::Events::LogoutData::Response",
         "ident": "LogoutDataResponse",
         "fields": [],
@@ -13359,7 +13359,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0ac0",
+        "offset": "0x7d2d10",
         "name": "Api::OneMe::Packets::Events::NotificationCallAcceptedData::Response",
         "ident": "NotificationCallAcceptedDataResponse",
         "fields": [
@@ -13394,7 +13394,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0b90",
+        "offset": "0x7d2de0",
         "name": "Api::OneMe::Packets::Events::NotificationCallFinishData::Response",
         "ident": "NotificationCallFinishDataResponse",
         "fields": [
@@ -13422,7 +13422,7 @@
       "name": "Api::OneMe::Packets::Events::NotificationMessageData",
       "ident": "NotificationMessageData",
       "request": {
-        "offset": "0x7cf1b0",
+        "offset": "0x7d1400",
         "name": "Api::OneMe::Packets::Events::NotificationMessageData::Parameters",
         "ident": "NotificationMessageDataParameters",
         "fields": [
@@ -13460,7 +13460,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cf650",
+        "offset": "0x7d18a0",
         "name": "Api::OneMe::Packets::Events::NotificationMessageData::Payload",
         "ident": "NotificationMessageDataPayload",
         "fields": [
@@ -13600,7 +13600,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cff60",
+        "offset": "0x7d21b0",
         "name": "Api::OneMe::Packets::Events::TypingData::Payload",
         "ident": "TypingDataPayload",
         "fields": [
@@ -13665,7 +13665,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0f90",
+        "offset": "0x7d31e0",
         "name": "Api::OneMe::Packets::Events::NotificationMarkData::Response",
         "ident": "NotificationMarkDataResponse",
         "fields": [
@@ -13760,7 +13760,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0d30",
+        "offset": "0x7d2f80",
         "name": "Api::OneMe::Packets::Events::NotificationContactData::Response",
         "ident": "NotificationContactDataResponse",
         "fields": [
@@ -13795,7 +13795,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cfe50",
+        "offset": "0x7d20a0",
         "name": "Api::OneMe::Packets::Events::PresenceNotificationMessageData::Payload",
         "ident": "PresenceNotificationMessageDataPayload",
         "fields": [
@@ -13845,7 +13845,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cf2a0",
+        "offset": "0x7d14f0",
         "name": "Api::OneMe::Packets::Events::ConfigChangeData::Payload",
         "ident": "ConfigChangeDataPayload",
         "fields": [
@@ -13880,7 +13880,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0c60",
+        "offset": "0x7d2eb0",
         "name": "Api::OneMe::Packets::Events::NotificationChatData::Response",
         "ident": "NotificationChatDataResponse",
         "fields": [
@@ -13915,7 +13915,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0940",
+        "offset": "0x7d2b90",
         "name": "Api::OneMe::Packets::Events::NotificationAttachData::Response",
         "ident": "NotificationAttachDataResponse",
         "fields": [
@@ -13995,7 +13995,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x50ef50",
+        "offset": "0x50f770",
         "name": "Api::OneMe::Types::IncomingCall",
         "ident": "IncomingCall",
         "fields": [
@@ -14135,7 +14135,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0780",
+        "offset": "0x7d29d0",
         "name": "Api::OneMe::Packets::Events::MessagesDeleteRangeData::Response",
         "ident": "MessagesDeleteRangeDataResponse",
         "fields": [
@@ -14215,7 +14215,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d05c0",
+        "offset": "0x7d2810",
         "name": "Api::OneMe::Packets::Events::MessagesDeleteData::Response",
         "ident": "MessagesDeleteDataResponse",
         "fields": [
@@ -14295,7 +14295,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x517700",
+        "offset": "0x5180d0",
         "name": "Api::OneMe::Types::Assets::UpdateContent",
         "ident": "AssetsUpdateContent",
         "fields": [
@@ -14435,7 +14435,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cf960",
+        "offset": "0x7d1bb0",
         "name": "Api::OneMe::Packets::Events::NotificationMessageDelayedData::Payload",
         "ident": "NotificationMessageDelayedDataPayload",
         "fields": [
@@ -14545,7 +14545,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d1240",
+        "offset": "0x7d3490",
         "name": "Api::OneMe::Packets::Events::ReactionsChangedData::Response",
         "ident": "ReactionsChangedDataResponse",
         "fields": [
@@ -14640,7 +14640,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d1430",
+        "offset": "0x7d3680",
         "name": "Api::OneMe::Packets::Events::YouReactedData::Response",
         "ident": "YouReactedDataResponse",
         "fields": [
@@ -14720,7 +14720,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d1170",
+        "offset": "0x7d33c0",
         "name": "Api::OneMe::Packets::Events::NotificationProfiletData::Response",
         "ident": "NotificationProfiletDataResponse",
         "fields": [
@@ -14755,7 +14755,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cf370",
+        "offset": "0x7d15c0",
         "name": "Api::OneMe::Packets::Events::NotificationCallsHistoryData::Payload",
         "ident": "NotificationCallsHistoryDataPayload",
         "fields": [
@@ -14850,7 +14850,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cfba0",
+        "offset": "0x7d1df0",
         "name": "Api::OneMe::Packets::Events::NotificationStoriesUpdateData::Payload",
         "ident": "NotificationStoriesUpdateDataPayload",
         "fields": [
@@ -14885,7 +14885,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cf580",
+        "offset": "0x7d17d0",
         "name": "Api::OneMe::Packets::Events::NotificationChatMessagePinnedData::Payload",
         "ident": "NotificationChatMessagePinnedDataPayload",
         "fields": [
@@ -14920,7 +14920,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7d0e00",
+        "offset": "0x7d3050",
         "name": "Api::OneMe::Packets::Events::NotificationFoldersData::Response",
         "ident": "NotificationFoldersDataResponse",
         "fields": [
@@ -15000,7 +15000,7 @@
         "warn": null
       },
       "response": {
-        "offset": "0x7cfc70",
+        "offset": "0x7d1ec0",
         "name": "Api::OneMe::Packets::Events::NotificationTranscriptionData::Payload",
         "ident": "NotificationTranscriptionDataPayload",
         "fields": [
@@ -15088,7 +15088,7 @@
     {
       "name": "Api::OneMe::Packets::Attachments::FileUpload::FileUploadInfo",
       "ident": "AttachmentsFileUploadInfo",
-      "offset": "0x94aa90",
+      "offset": "0x94cbf0",
       "fields": [
         {
           "name": "fileId",
@@ -15141,7 +15141,7 @@
     {
       "name": "Api::OneMe::Packets::Attachments::PhotoUrlRefresh::PhotosUpdate",
       "ident": "AttachmentsPhotoUrlRefreshPhotosUpdate",
-      "offset": "0x9779d0",
+      "offset": "0x979b30",
       "fields": [
         {
           "name": "chatId",
@@ -15209,7 +15209,7 @@
     {
       "name": "Api::OneMe::Packets::Attachments::VideoUpload::VideoUploadInfo",
       "ident": "AttachmentsVideoUploadInfo",
-      "offset": "0x518870",
+      "offset": "0x519290",
       "fields": [
         {
           "name": "url",
@@ -15262,7 +15262,7 @@
     {
       "name": "Api::OneMe::Packets::Auth::OneMe::AuthCheck::Response::Status",
       "ident": "AuthCheckResponseStatus",
-      "offset": "0x83f890",
+      "offset": "0x8419f0",
       "fields": [
         {
           "name": "loginAvailable",
@@ -15300,7 +15300,7 @@
     {
       "name": "Api::OneMe::Packets::Auth::OneMe::Details2FA::Response::Password",
       "ident": "AuthDetails2FAResponsePassword",
-      "offset": "0x88c580",
+      "offset": "0x88e6e0",
       "fields": [
         {
           "name": "enabled",
@@ -15353,7 +15353,7 @@
     {
       "name": "Api::OneMe::Packets::Auth::OneMe::PasswordChallenge",
       "ident": "AuthPasswordChallenge",
-      "offset": "0x83bcd0",
+      "offset": "0x83de30",
       "fields": [
         {
           "name": "hint",
@@ -15421,7 +15421,7 @@
     {
       "name": "Api::OneMe::Packets::Auth::OneMe::PasswordChallenge::Config",
       "ident": "AuthPasswordChallengeConfig",
-      "offset": "0x838170",
+      "offset": "0x83a2d0",
       "fields": [
         {
           "name": "passMinLen",
@@ -15474,7 +15474,7 @@
     {
       "name": "Api::OneMe::Packets::Auth::OneMe::TokenAttributes",
       "ident": "AuthTokenAttributes",
-      "offset": "0x83f9b0",
+      "offset": "0x841b10",
       "fields": [
         {
           "name": "token",
@@ -15497,7 +15497,7 @@
     {
       "name": "Api::OneMe::Packets::Comments::GetCommentsUpdates::Response::CommentInfoUpdate",
       "ident": "CommentsGetCommentsUpdatesResponseCommentInfoUpdate",
-      "offset": "0xb34010",
+      "offset": "0xb3a110",
       "fields": [
         {
           "name": "postId",
@@ -15535,7 +15535,7 @@
     {
       "name": "Api::OneMe::Packets::ComplainReasonsGet::ComplainsReason",
       "ident": "ComplainReasonsGetComplainsReason",
-      "offset": "0xb7d430",
+      "offset": "0xb83530",
       "fields": [
         {
           "name": "typeId",
@@ -15573,7 +15573,7 @@
     {
       "name": "Api::OneMe::Packets::ComplainReasonsGet::ComplainsTypeReasonList",
       "ident": "ComplainReasonsGetComplainsTypeReasonList",
-      "offset": "0xb7d540",
+      "offset": "0xb83640",
       "fields": [
         {
           "name": "reasonId",
@@ -15611,7 +15611,7 @@
     {
       "name": "Api::OneMe::Packets::EntityOrgInfo::Button",
       "ident": "EntityOrgInfoButton",
-      "offset": "0xf637c0",
+      "offset": "0xf74380",
       "fields": [
         {
           "name": "type",
@@ -15724,7 +15724,7 @@
     {
       "name": "Api::OneMe::Packets::EntityOrgInfo::EntityId",
       "ident": "EntityOrgInfoEntityId",
-      "offset": "0xf63ea0",
+      "offset": "0xf74a60",
       "fields": [
         {
           "name": "chatId",
@@ -15762,7 +15762,7 @@
     {
       "name": "Api::OneMe::Packets::Log::LogEvent",
       "ident": "LogEvent",
-      "offset": "0x4b39e0",
+      "offset": "0x4b4190",
       "fields": [
         {
           "name": "time",
@@ -15876,7 +15876,7 @@
     {
       "name": "Api::OneMe::Packets::Polls::GetPollUpdates::Parameters::ChatPollUpdate",
       "ident": "PollsGetPollUpdatesParametersChatPollUpdate",
-      "offset": "0xe47ec0",
+      "offset": "0xe58a80",
       "fields": [
         {
           "name": "messageId",
@@ -15914,7 +15914,7 @@
     {
       "name": "Api::OneMe::Packets::UserAgent",
       "ident": "UserAgent",
-      "offset": "0x61b800",
+      "offset": "0x61c200",
       "fields": [
         {
           "name": "deviceType",
@@ -16072,7 +16072,7 @@
     {
       "name": "Api::OneMe::Types::AdminParticipant",
       "ident": "AdminParticipant",
-      "offset": "0x50a5b0",
+      "offset": "0x50adc0",
       "fields": [
         {
           "name": "id",
@@ -16140,7 +16140,7 @@
     {
       "name": "Api::OneMe::Types::AnimojiSet",
       "ident": "AnimojiSet",
-      "offset": "0x90f3a0",
+      "offset": "0x911500",
       "fields": [
         {
           "name": "id",
@@ -16238,7 +16238,7 @@
     {
       "name": "Api::OneMe::Types::Assets::AssetSync",
       "ident": "AssetsAssetSync",
-      "offset": "0x5ae470",
+      "offset": "0x5aee70",
       "fields": [
         {
           "name": "type",
@@ -16276,7 +16276,7 @@
     {
       "name": "Api::OneMe::Types::Assets::RecentEmojiItem",
       "ident": "AssetsRecentEmojiItem",
-      "offset": "0x511990",
+      "offset": "0x5121b0",
       "fields": [
         {
           "name": "id",
@@ -16329,7 +16329,7 @@
     {
       "name": "Api::OneMe::Types::Assets::RecentItem",
       "ident": "AssetsRecentItem",
-      "offset": "0x511ad0",
+      "offset": "0x5122f0",
       "fields": [
         {
           "name": "type",
@@ -16397,7 +16397,7 @@
     {
       "name": "Api::OneMe::Types::Assets::Section",
       "ident": "AssetsSection",
-      "offset": "0x5122e0",
+      "offset": "0x512b00",
       "fields": [
         {
           "name": "id",
@@ -16585,7 +16585,7 @@
     {
       "name": "Api::OneMe::Types::Assets::UpdateResult",
       "ident": "AssetsUpdateResult",
-      "offset": "0x5b0b80",
+      "offset": "0x5b1580",
       "fields": [
         {
           "name": "type",
@@ -16801,7 +16801,7 @@
     {
       "name": "Api::OneMe::Types::AuthorId",
       "ident": "AuthorId",
-      "offset": "0x9d82d0",
+      "offset": "0x9da3a0",
       "fields": [
         {
           "name": "userId",
@@ -16839,7 +16839,7 @@
     {
       "name": "Api::OneMe::Types::AvatarInfo",
       "ident": "AvatarInfo",
-      "offset": "0x837a30",
+      "offset": "0x839b90",
       "fields": [
         {
           "name": "id",
@@ -16892,7 +16892,7 @@
     {
       "name": "Api::OneMe::Types::Banner",
       "ident": "Banner",
-      "offset": "0x50a970",
+      "offset": "0x50b180",
       "fields": [
         {
           "name": "id",
@@ -17050,7 +17050,7 @@
     {
       "name": "Api::OneMe::Types::Bot::BotCommand",
       "ident": "BotCommand",
-      "offset": "0x12712a0",
+      "offset": "0x1282590",
       "fields": [
         {
           "name": "botId",
@@ -17103,7 +17103,7 @@
     {
       "name": "Api::OneMe::Types::Bot::StartMessage",
       "ident": "BotStartMessage",
-      "offset": "0x1272900",
+      "offset": "0x1283bf0",
       "fields": [
         {
           "name": "media",
@@ -17142,7 +17142,7 @@
     {
       "name": "Api::OneMe::Types::Bot::Text",
       "ident": "BotText",
-      "offset": "0x1272ba0",
+      "offset": "0x1283e90",
       "fields": [
         {
           "name": "text",
@@ -17180,7 +17180,7 @@
     {
       "name": "Api::OneMe::Types::Button",
       "ident": "Button",
-      "offset": "0x13ebd30",
+      "offset": "0x13fd580",
       "fields": [
         {
           "name": "type",
@@ -17293,7 +17293,7 @@
     {
       "name": "Api::OneMe::Types::CallChatMembersLoadConfig",
       "ident": "CallChatMembersLoadConfig",
-      "offset": "0x50ae30",
+      "offset": "0x50b640",
       "fields": [
         {
           "name": "min-in-call",
@@ -17331,7 +17331,7 @@
     {
       "name": "Api::OneMe::Types::CallHistory",
       "ident": "CallHistory",
-      "offset": "0x9f2a10",
+      "offset": "0x9f4ae0",
       "fields": [
         {
           "name": "chatId",
@@ -17399,7 +17399,7 @@
     {
       "name": "Api::OneMe::Types::CallHistoryItem",
       "ident": "CallHistoryItem",
-      "offset": "0x50af20",
+      "offset": "0x50b730",
       "fields": [
         {
           "name": "historyId",
@@ -17587,7 +17587,7 @@
     {
       "name": "Api::OneMe::Types::CallOutVerificationParams",
       "ident": "CallOutVerificationParams",
-      "offset": "0x837dd0",
+      "offset": "0x839f30",
       "fields": [
         {
           "name": "trackId",
@@ -17655,7 +17655,7 @@
     {
       "name": "Api::OneMe::Types::CallRateParams",
       "ident": "CallRateParams",
-      "offset": "0x50b340",
+      "offset": "0x50bb50",
       "fields": [
         {
           "name": "limit",
@@ -17723,7 +17723,7 @@
     {
       "name": "Api::OneMe::Types::ChannelHubBot",
       "ident": "ChannelHubBot",
-      "offset": "0x50b4c0",
+      "offset": "0x50bcd0",
       "fields": [
         {
           "name": "appId",
@@ -17761,7 +17761,7 @@
     {
       "name": "Api::OneMe::Types::Chat",
       "ident": "Chat",
-      "offset": "0x50b5d0",
+      "offset": "0x50bde0",
       "fields": [
         {
           "name": "id",
@@ -18607,7 +18607,7 @@
     {
       "name": "Api::OneMe::Types::ChatFolder",
       "ident": "ChatFolder",
-      "offset": "0x50c570",
+      "offset": "0x50cd80",
       "fields": [
         {
           "name": "id",
@@ -18810,7 +18810,7 @@
     {
       "name": "Api::OneMe::Types::ChatId",
       "ident": "ChatId",
-      "offset": "0x50ca10",
+      "offset": "0x50d220",
       "fields": [
         {
           "name": "type",
@@ -18863,7 +18863,7 @@
     {
       "name": "Api::OneMe::Types::ChatLink",
       "ident": "ChatLink",
-      "offset": "0x12547f0",
+      "offset": "0x1265ae0",
       "fields": [
         {
           "name": "id",
@@ -18931,7 +18931,7 @@
     {
       "name": "Api::OneMe::Types::ChatMember",
       "ident": "ChatMember",
-      "offset": "0x9d8f90",
+      "offset": "0x9db060",
       "fields": [
         {
           "name": "contact",
@@ -19029,7 +19029,7 @@
     {
       "name": "Api::OneMe::Types::ChatReactionsSettings",
       "ident": "ChatReactionsSettings",
-      "offset": "0x50cb60",
+      "offset": "0x50d370",
       "fields": [
         {
           "name": "chatId",
@@ -19127,7 +19127,7 @@
     {
       "name": "Api::OneMe::Types::ChatResult",
       "ident": "ChatResult",
-      "offset": "0x1025220",
+      "offset": "0x10346c0",
       "fields": [
         {
           "name": "chatId",
@@ -19225,7 +19225,7 @@
     {
       "name": "Api::OneMe::Types::ChatSettings",
       "ident": "ChatSettings",
-      "offset": "0x50cdb0",
+      "offset": "0x50d5c0",
       "fields": [
         {
           "name": "dontDisturbUntil",
@@ -19338,7 +19338,7 @@
     {
       "name": "Api::OneMe::Types::CommentsCounterTtl",
       "ident": "CommentsCounterTtl",
-      "offset": "0x15fa410",
+      "offset": "0x160c460",
       "fields": [
         {
           "name": "channel",
@@ -19391,7 +19391,7 @@
     {
       "name": "Api::OneMe::Types::CommentsInfo",
       "ident": "CommentsInfo",
-      "offset": "0x50d030",
+      "offset": "0x50d840",
       "fields": [
         {
           "name": "totalCount",
@@ -19414,7 +19414,7 @@
     {
       "name": "Api::OneMe::Types::Configuration",
       "ident": "Configuration",
-      "offset": "0x50d0d0",
+      "offset": "0x50d8e0",
       "fields": [
         {
           "name": "hash",
@@ -19519,7 +19519,7 @@
     {
       "name": "Api::OneMe::Types::Contact",
       "ident": "Contact",
-      "offset": "0x50d2e0",
+      "offset": "0x50daf0",
       "fields": [
         {
           "name": "id",
@@ -19827,7 +19827,7 @@
     {
       "name": "Api::OneMe::Types::ContactName",
       "ident": "ContactName",
-      "offset": "0x50d950",
+      "offset": "0x50e160",
       "fields": [
         {
           "name": "firstName",
@@ -19880,7 +19880,7 @@
     {
       "name": "Api::OneMe::Types::ContactResult",
       "ident": "ContactResult",
-      "offset": "0xce17a0",
+      "offset": "0xcf23e0",
       "fields": [
         {
           "name": "contact",
@@ -19978,7 +19978,7 @@
     {
       "name": "Api::OneMe::Types::Creation2FAConfig",
       "ident": "Creation2FAConfig",
-      "offset": "0x50e9b0",
+      "offset": "0x50f1d0",
       "fields": [
         {
           "name": "enabled",
@@ -20046,7 +20046,7 @@
     {
       "name": "Api::OneMe::Types::Crop",
       "ident": "Crop",
-      "offset": "0x13856f0",
+      "offset": "0x1396d10",
       "fields": [
         {
           "name": "x1",
@@ -20114,7 +20114,7 @@
     {
       "name": "Api::OneMe::Types::DelayedTamAttributes",
       "ident": "DelayedTamAttributes",
-      "offset": "0x50eb30",
+      "offset": "0x50f350",
       "fields": [
         {
           "name": "timeToFire",
@@ -20152,7 +20152,7 @@
     {
       "name": "Api::OneMe::Types::ExternalChatRestriction",
       "ident": "ExternalChatRestriction",
-      "offset": "0x12d5500",
+      "offset": "0x12e6b50",
       "fields": [
         {
           "name": "chatId",
@@ -20205,7 +20205,7 @@
     {
       "name": "Api::OneMe::Types::FolderWidget",
       "ident": "FolderWidget",
-      "offset": "0x50ec30",
+      "offset": "0x50f450",
       "fields": [
         {
           "name": "id",
@@ -20318,7 +20318,7 @@
     {
       "name": "Api::OneMe::Types::Icon",
       "ident": "Icon",
-      "offset": "0x13ece60",
+      "offset": "0x13fe6b0",
       "fields": [
         {
           "name": "url",
@@ -20371,7 +20371,7 @@
     {
       "name": "Api::OneMe::Types::Keyboard",
       "ident": "Keyboard",
-      "offset": "0x13ed390",
+      "offset": "0x13febe0",
       "fields": [
         {
           "name": "buttons",
@@ -20394,7 +20394,7 @@
     {
       "name": "Api::OneMe::Types::LiveStream",
       "ident": "LiveStream",
-      "offset": "0xceed40",
+      "offset": "0xcff980",
       "fields": [
         {
           "name": "chatId",
@@ -20448,7 +20448,7 @@
     {
       "name": "Api::OneMe::Types::Log::AdditionalLinkActionMeta",
       "ident": "LogAdditionalLinkActionMeta",
-      "offset": "0x4b2110",
+      "offset": "0x4b28c0",
       "fields": [
         {
           "name": "chat_id",
@@ -20501,7 +20501,7 @@
     {
       "name": "Api::OneMe::Types::Log::AdditionalLinkCreateMeta",
       "ident": "LogAdditionalLinkCreateMeta",
-      "offset": "0x4b2250",
+      "offset": "0x4b2a00",
       "fields": [
         {
           "name": "chat_id",
@@ -20524,21 +20524,21 @@
     {
       "name": "Api::OneMe::Types::Log::CalloutScreenMeta",
       "ident": "LogCalloutScreenMeta",
-      "offset": "0x72bc20",
+      "offset": "0x72de50",
       "fields": [],
       "warn": "no data found"
     },
     {
       "name": "Api::OneMe::Types::Log::ChannelCreationBotEntryMeta",
       "ident": "LogChannelCreationBotEntryMeta",
-      "offset": "0x72bdf0",
+      "offset": "0x72e020",
       "fields": [],
       "warn": "no data found"
     },
     {
       "name": "Api::OneMe::Types::Log::ForwardPostMeta",
       "ident": "LogForwardPostMeta",
-      "offset": "0x4b2dd0",
+      "offset": "0x4b3580",
       "fields": [
         {
           "name": "message_id",
@@ -20576,7 +20576,7 @@
     {
       "name": "Api::OneMe::Types::Log::GoToPinnedMessageMeta",
       "ident": "LogGoToPinnedMessageMeta",
-      "offset": "0x4b2ec0",
+      "offset": "0x4b3670",
       "fields": [
         {
           "name": "sourceType",
@@ -20644,7 +20644,7 @@
     {
       "name": "Api::OneMe::Types::Log::InlineKeyboardActionsSourceMeta",
       "ident": "LogInlineKeyboardActionsSourceMeta",
-      "offset": "0x4b3090",
+      "offset": "0x4b3840",
       "fields": [
         {
           "name": "sourceType",
@@ -20772,7 +20772,7 @@
     {
       "name": "Api::OneMe::Types::Log::MessageSendProperties",
       "ident": "LogMessageSendProperties",
-      "offset": "0x4b3cb0",
+      "offset": "0x4b4460",
       "fields": [
         {
           "name": "flow",
@@ -20952,7 +20952,7 @@
     {
       "name": "Api::OneMe::Types::Log::MessageSendSpan",
       "ident": "LogMessageSendSpan",
-      "offset": "0x4b4040",
+      "offset": "0x4b47f0",
       "fields": [
         {
           "name": "name",
@@ -20990,7 +20990,7 @@
     {
       "name": "Api::OneMe::Types::Log::No2faScreenMeta",
       "ident": "LogNo2faScreenMeta",
-      "offset": "0x4b41f0",
+      "offset": "0x4b49a0",
       "fields": [
         {
           "name": "buttonId",
@@ -21013,7 +21013,7 @@
     {
       "name": "Api::OneMe::Types::Log::OpenBroadcatButtonMeta",
       "ident": "LogOpenBroadcatButtonMeta",
-      "offset": "0x4b4290",
+      "offset": "0x4b4a40",
       "fields": [
         {
           "name": "channel_id",
@@ -21051,7 +21051,7 @@
     {
       "name": "Api::OneMe::Types::Log::PermissionParams",
       "ident": "LogPermissionParams",
-      "offset": "0x4b4570",
+      "offset": "0x4b4d20",
       "fields": [
         {
           "name": "pType",
@@ -21089,7 +21089,7 @@
     {
       "name": "Api::OneMe::Types::Log::ProfileButtonMeta",
       "ident": "LogProfileButtonMeta",
-      "offset": "0x4b46a0",
+      "offset": "0x4b4e50",
       "fields": [
         {
           "name": "buttonName",
@@ -21112,7 +21112,7 @@
     {
       "name": "Api::OneMe::Types::Log::Reset2faMeta",
       "ident": "LogReset2faMeta",
-      "offset": "0x4b4770",
+      "offset": "0x4b4f20",
       "fields": [
         {
           "name": "buttonId",
@@ -21135,7 +21135,7 @@
     {
       "name": "Api::OneMe::Types::Log::SearchClickMeta",
       "ident": "LogSearchClickMeta",
-      "offset": "0x4b4810",
+      "offset": "0x4b4fc0",
       "fields": [
         {
           "name": "queryId",
@@ -21233,7 +21233,7 @@
     {
       "name": "Api::OneMe::Types::Log::SearchEventParams::ChatMeta",
       "ident": "LogSearchEventParamsChatMeta",
-      "offset": "0x4b23d0",
+      "offset": "0x4b2b80",
       "fields": [
         {
           "name": "conversationType",
@@ -21271,7 +21271,7 @@
     {
       "name": "Api::OneMe::Types::Log::SearchEventParams::Counters",
       "ident": "LogSearchEventParamsCounters",
-      "offset": "0x4b2600",
+      "offset": "0x4b2db0",
       "fields": [
         {
           "name": "LOCAL_SEARCH",
@@ -21294,7 +21294,7 @@
     {
       "name": "Api::OneMe::Types::Log::SearchEventParams::Item",
       "ident": "LogSearchEventParamsItem",
-      "offset": "0x4b3360",
+      "offset": "0x4b3b10",
       "fields": [
         {
           "name": "itemMeta",
@@ -21317,7 +21317,7 @@
     {
       "name": "Api::OneMe::Types::Log::SearchEventParams::ItemMeta",
       "ident": "LogSearchEventParamsItemMeta",
-      "offset": "0x4b3430",
+      "offset": "0x4b3be0",
       "fields": [
         {
           "name": "chatMeta",
@@ -21340,7 +21340,7 @@
     {
       "name": "Api::OneMe::Types::Log::SearchEventParams::Items",
       "ident": "LogSearchEventParamsItems",
-      "offset": "0x4b3500",
+      "offset": "0x4b3cb0",
       "fields": [
         {
           "name": "items",
@@ -21363,7 +21363,7 @@
     {
       "name": "Api::OneMe::Types::Log::SearchEventParams::Sections",
       "ident": "LogSearchEventParamsSections",
-      "offset": "0x4b4a40",
+      "offset": "0x4b51f0",
       "fields": [
         {
           "name": "LOCAL_SEARCH",
@@ -21386,7 +21386,7 @@
     {
       "name": "Api::OneMe::Types::Log::SettingsBackgroundAdditionallyParams",
       "ident": "LogSettingsBackgroundAdditionallyParams",
-      "offset": "0x4b4af0",
+      "offset": "0x4b52a0",
       "fields": [
         {
           "name": "theme",
@@ -21424,7 +21424,7 @@
     {
       "name": "Api::OneMe::Types::Log::SettingsThemeAdditionallyParams",
       "ident": "LogSettingsThemeAdditionallyParams",
-      "offset": "0x4b4be0",
+      "offset": "0x4b5390",
       "fields": [
         {
           "name": "background",
@@ -21462,7 +21462,7 @@
     {
       "name": "Api::OneMe::Types::Log::StoryViewerPerformanceProperties",
       "ident": "LogStoryViewerPerformanceProperties",
-      "offset": "0x4b5150",
+      "offset": "0x4b5900",
       "fields": [
         {
           "name": "mode",
@@ -21545,7 +21545,7 @@
     {
       "name": "Api::OneMe::Types::Log::StoryViewerPerformanceSpan",
       "ident": "LogStoryViewerPerformanceSpan",
-      "offset": "0x4b5370",
+      "offset": "0x4b5b20",
       "fields": [
         {
           "name": "name",
@@ -21583,7 +21583,7 @@
     {
       "name": "Api::OneMe::Types::Log::UploadProperties",
       "ident": "LogUploadProperties",
-      "offset": "0x4b5690",
+      "offset": "0x4b5e40",
       "fields": [
         {
           "name": "cid",
@@ -21756,7 +21756,7 @@
     {
       "name": "Api::OneMe::Types::Log::UploadSpan",
       "ident": "LogUploadSpan",
-      "offset": "0x4b5a30",
+      "offset": "0x4b61e0",
       "fields": [
         {
           "name": "name",
@@ -21794,7 +21794,7 @@
     {
       "name": "Api::OneMe::Types::Log::VideoSpeedChangeMeta",
       "ident": "LogVideoSpeedChangeMeta",
-      "offset": "0x4b5b60",
+      "offset": "0x4b6310",
       "fields": [
         {
           "name": "speed",
@@ -21847,7 +21847,7 @@
     {
       "name": "Api::OneMe::Types::Login2Flags",
       "ident": "Login2Flags",
-      "offset": "0x10b3680",
+      "offset": "0x10c2b20",
       "fields": [
         {
           "name": "contactsEnabled",
@@ -21900,14 +21900,14 @@
     {
       "name": "Api::OneMe::Types::MapFilterSubjects",
       "ident": "MapFilterSubjects",
-      "offset": "0xcb8e40",
+      "offset": "0xcc2e80",
       "fields": [],
       "warn": "no data found"
     },
     {
       "name": "Api::OneMe::Types::MapSubject",
       "ident": "MapSubject",
-      "offset": "0x50f540",
+      "offset": "0x50fd60",
       "fields": [
         {
           "name": "organizationIds",
@@ -21930,7 +21930,7 @@
     {
       "name": "Api::OneMe::Types::MenuButton",
       "ident": "MenuButton",
-      "offset": "0x50f5f0",
+      "offset": "0x50fe10",
       "fields": [
         {
           "name": "text",
@@ -21953,7 +21953,7 @@
     {
       "name": "Api::OneMe::Types::Message",
       "ident": "Message",
-      "offset": "0x50f6a0",
+      "offset": "0x50fec0",
       "fields": [
         {
           "name": "id",
@@ -22277,7 +22277,7 @@
     {
       "name": "Api::OneMe::Types::MessageElement",
       "ident": "MessageElement",
-      "offset": "0x50fdb0",
+      "offset": "0x5105d0",
       "fields": [
         {
           "name": "entityId",
@@ -22375,7 +22375,7 @@
     {
       "name": "Api::OneMe::Types::MessageElement::AttributesMap",
       "ident": "MessageElementAttributesMap",
-      "offset": "0x50a7e0",
+      "offset": "0x50aff0",
       "fields": [
         {
           "name": "url",
@@ -22443,7 +22443,7 @@
     {
       "name": "Api::OneMe::Types::MessageLink",
       "ident": "MessageLink",
-      "offset": "0x510000",
+      "offset": "0x510820",
       "fields": [
         {
           "name": "type",
@@ -22541,7 +22541,7 @@
     {
       "name": "Api::OneMe::Types::MessagePreview",
       "ident": "MessagePreview",
-      "offset": "0x510260",
+      "offset": "0x510a80",
       "fields": [
         {
           "name": "text",
@@ -22580,7 +22580,7 @@
     {
       "name": "Api::OneMe::Types::MessageReaction",
       "ident": "MessageReaction",
-      "offset": "0x510370",
+      "offset": "0x510b90",
       "fields": [
         {
           "name": "reactionType",
@@ -22618,7 +22618,7 @@
     {
       "name": "Api::OneMe::Types::MessageReactionCounter",
       "ident": "MessageReactionCounter",
-      "offset": "0x5104a0",
+      "offset": "0x510cc0",
       "fields": [
         {
           "name": "reaction",
@@ -22656,7 +22656,7 @@
     {
       "name": "Api::OneMe::Types::MessageReactionEntry",
       "ident": "MessageReactionEntry",
-      "offset": "0xb344e0",
+      "offset": "0xb3a5e0",
       "fields": [
         {
           "name": "userId",
@@ -22694,7 +22694,7 @@
     {
       "name": "Api::OneMe::Types::MessageReactionInfo",
       "ident": "MessageReactionInfo",
-      "offset": "0x5105d0",
+      "offset": "0x510df0",
       "fields": [
         {
           "name": "counters",
@@ -22747,7 +22747,7 @@
     {
       "name": "Api::OneMe::Types::MessageResult",
       "ident": "MessageResult",
-      "offset": "0xd393d0",
+      "offset": "0xd4a010",
       "fields": [
         {
           "name": "message",
@@ -22785,7 +22785,7 @@
     {
       "name": "Api::OneMe::Types::MessageStats",
       "ident": "MessageStats",
-      "offset": "0x510720",
+      "offset": "0x510f40",
       "fields": [
         {
           "name": "views",
@@ -22823,7 +22823,7 @@
     {
       "name": "Api::OneMe::Types::OneMeMediaPlayer",
       "ident": "OneMeMediaPlayer",
-      "offset": "0x510810",
+      "offset": "0x511030",
       "fields": [
         {
           "name": "ru_trusted_ca",
@@ -22846,7 +22846,7 @@
     {
       "name": "Api::OneMe::Types::OrgLink",
       "ident": "OrgLink",
-      "offset": "0xf8ff90",
+      "offset": "0xfa0b50",
       "fields": [
         {
           "name": "placement",
@@ -22914,7 +22914,7 @@
     {
       "name": "Api::OneMe::Types::Organization",
       "ident": "Organization",
-      "offset": "0xf90480",
+      "offset": "0xfa1040",
       "fields": [
         {
           "name": "id",
@@ -23072,7 +23072,7 @@
     {
       "name": "Api::OneMe::Types::OutgoingMessage",
       "ident": "OutgoingMessage",
-      "offset": "0x9d9980",
+      "offset": "0x9dba50",
       "fields": [
         {
           "name": "cid",
@@ -23246,7 +23246,7 @@
     {
       "name": "Api::OneMe::Types::OutgoingMessage::OutgoingMessageLink",
       "ident": "OutgoingMessageLink",
-      "offset": "0x9d9d50",
+      "offset": "0x9dbe20",
       "fields": [
         {
           "name": "type",
@@ -23314,7 +23314,7 @@
     {
       "name": "Api::OneMe::Types::P2PBusinessStatusPaid",
       "ident": "P2PBusinessStatusPaid",
-      "offset": "0x5108b0",
+      "offset": "0x5110d0",
       "fields": [
         {
           "name": "enabled",
@@ -23352,7 +23352,7 @@
     {
       "name": "Api::OneMe::Types::PeerStories",
       "ident": "PeerStories",
-      "offset": "0x76afc0",
+      "offset": "0x76d1f0",
       "fields": [
         {
           "name": "owner",
@@ -23404,7 +23404,7 @@
     {
       "name": "Api::OneMe::Types::PinnedMessages::State",
       "ident": "PinnedMessagesState",
-      "offset": "0x517040",
+      "offset": "0x517a10",
       "fields": [
         {
           "name": "chatId",
@@ -23532,7 +23532,7 @@
     {
       "name": "Api::OneMe::Types::PlatformEnabled",
       "ident": "PlatformEnabled",
-      "offset": "0x5113a0",
+      "offset": "0x511bc0",
       "fields": [
         {
           "name": "windows",
@@ -23585,7 +23585,7 @@
     {
       "name": "Api::OneMe::Types::Poll",
       "ident": "Poll",
-      "offset": "0xd1f6b0",
+      "offset": "0xd302f0",
       "fields": [
         {
           "name": "pollId",
@@ -23683,7 +23683,7 @@
     {
       "name": "Api::OneMe::Types::PollAnswer",
       "ident": "PollAnswer",
-      "offset": "0xd1f930",
+      "offset": "0xd30570",
       "fields": [
         {
           "name": "text",
@@ -23721,7 +23721,7 @@
     {
       "name": "Api::OneMe::Types::PollAnswerStats",
       "ident": "PollAnswerStats",
-      "offset": "0xd1fa50",
+      "offset": "0xd30690",
       "fields": [
         {
           "name": "userId",
@@ -23759,7 +23759,7 @@
     {
       "name": "Api::OneMe::Types::PollState",
       "ident": "PollState",
-      "offset": "0xd1fbd0",
+      "offset": "0xd30810",
       "fields": [
         {
           "name": "total",
@@ -23812,7 +23812,7 @@
     {
       "name": "Api::OneMe::Types::PollStateResults",
       "ident": "PollStateResults",
-      "offset": "0xd1fd20",
+      "offset": "0xd30960",
       "fields": [
         {
           "name": "answerId",
@@ -23895,7 +23895,7 @@
     {
       "name": "Api::OneMe::Types::PollTtl",
       "ident": "PollTtl",
-      "offset": "0x5114d0",
+      "offset": "0x511cf0",
       "fields": [
         {
           "name": "chat",
@@ -23948,7 +23948,7 @@
     {
       "name": "Api::OneMe::Types::Presence",
       "ident": "Presence",
-      "offset": "0x511600",
+      "offset": "0x511e20",
       "fields": [
         {
           "name": "on",
@@ -24001,7 +24001,7 @@
     {
       "name": "Api::OneMe::Types::PresetAvatarsInfo",
       "ident": "PresetAvatarsInfo",
-      "offset": "0x83c280",
+      "offset": "0x83e3e0",
       "fields": [
         {
           "name": "name",
@@ -24039,7 +24039,7 @@
     {
       "name": "Api::OneMe::Types::Profile",
       "ident": "Profile",
-      "offset": "0x511750",
+      "offset": "0x511f70",
       "fields": [
         {
           "name": "contact",
@@ -24077,7 +24077,7 @@
     {
       "name": "Api::OneMe::Types::PublicResult",
       "ident": "PublicResult",
-      "offset": "0x1026150",
+      "offset": "0x10355f0",
       "fields": [
         {
           "name": "chat",
@@ -24130,7 +24130,7 @@
     {
       "name": "Api::OneMe::Types::ReactionsRankConfig",
       "ident": "ReactionsRankConfig",
-      "offset": "0x511860",
+      "offset": "0x512080",
       "fields": [
         {
           "name": "limit",
@@ -24183,7 +24183,7 @@
     {
       "name": "Api::OneMe::Types::RejectedParticipant",
       "ident": "RejectedParticipant",
-      "offset": "0xa15d10",
+      "offset": "0xa17de0",
       "fields": [
         {
           "name": "id",
@@ -24221,7 +24221,7 @@
     {
       "name": "Api::OneMe::Types::ReplyButton",
       "ident": "ReplyButton",
-      "offset": "0x1811f60",
+      "offset": "0x1825510",
       "fields": [
         {
           "name": "type",
@@ -24290,7 +24290,7 @@
     {
       "name": "Api::OneMe::Types::RestrictionInfo",
       "ident": "RestrictionInfo",
-      "offset": "0x12d5b40",
+      "offset": "0x12e7190",
       "fields": [
         {
           "name": "restrictionType",
@@ -24328,7 +24328,7 @@
     {
       "name": "Api::OneMe::Types::ServerSettings",
       "ident": "ServerSettings",
-      "offset": "0x512710",
+      "offset": "0x512f30",
       "fields": [
         {
           "name": "reactions-menu",
@@ -24368,6 +24368,21 @@
             "ident": null,
             "optional": true,
             "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "file-upload-unsupported-types",
+          "type": {
+            "full": "std::optional<std::vector<std::string>>",
+            "name": "std::string",
+            "ident": null,
+            "optional": true,
+            "array": true,
             "bytes": false,
             "map": false,
             "polymorphic": false
@@ -27728,6 +27743,21 @@
           "recursive": false
         },
         {
+          "name": "self-service-calls-popup-once-per-run",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
           "name": "not-contact-placeholder",
           "type": {
             "full": "std::optional<bool>",
@@ -27838,21 +27868,6 @@
             "full": "std::optional<bool>",
             "name": "bool",
             "ident": null,
-            "optional": true,
-            "array": false,
-            "bytes": false,
-            "map": false,
-            "polymorphic": false
-          },
-          "required": false,
-          "recursive": false
-        },
-        {
-          "name": "desktop-thorvg-enable",
-          "type": {
-            "full": "std::optional<Api::OneMe::Types::PlatformEnabled>",
-            "name": "Api::OneMe::Types::PlatformEnabled",
-            "ident": "PlatformEnabled",
             "optional": true,
             "array": false,
             "bytes": false,
@@ -28268,6 +28283,36 @@
           "recursive": false
         },
         {
+          "name": "calls-new-stop-recdialog",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "calls-remove-dialog",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
           "name": "assets-sync-cmd",
           "type": {
             "full": "std::optional<bool>",
@@ -28536,6 +28581,111 @@
           },
           "required": false,
           "recursive": false
+        },
+        {
+          "name": "desktop-upload-status-request",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "global-search-new-ui",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "search-shortnames",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "search-bot-shortnames",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "suspicious-login-informer",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "desktop-in-memory-dialogs-count",
+          "type": {
+            "full": "std::optional<int64_t>",
+            "name": "int64_t",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
+        },
+        {
+          "name": "contact-sharing",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
         }
       ],
       "warn": null
@@ -28543,7 +28693,7 @@
     {
       "name": "Api::OneMe::Types::Session",
       "ident": "Session",
-      "offset": "0x516c20",
+      "offset": "0x5175f0",
       "fields": [
         {
           "name": "time",
@@ -28626,7 +28776,7 @@
     {
       "name": "Api::OneMe::Types::ShowWebappSearchCase",
       "ident": "ShowWebappSearchCase",
-      "offset": "0x516e50",
+      "offset": "0x517820",
       "fields": [
         {
           "name": "items",
@@ -28649,7 +28799,7 @@
     {
       "name": "Api::OneMe::Types::ShowWebappSearchCaseItem",
       "ident": "ShowWebappSearchCaseItem",
-      "offset": "0x516f00",
+      "offset": "0x5178d0",
       "fields": [
         {
           "name": "id",
@@ -28702,7 +28852,7 @@
     {
       "name": "Api::OneMe::Types::StickerSet",
       "ident": "StickerSet",
-      "offset": "0x912ee0",
+      "offset": "0x915040",
       "fields": [
         {
           "name": "id",
@@ -28845,7 +28995,7 @@
     {
       "name": "Api::OneMe::Types::StoriesConfig",
       "ident": "StoriesConfig",
-      "offset": "0x517320",
+      "offset": "0x517cf0",
       "fields": [
         {
           "name": "photo-duration",
@@ -28913,7 +29063,7 @@
     {
       "name": "Api::OneMe::Types::StoriesPreview",
       "ident": "StoriesPreview",
-      "offset": "0x5174a0",
+      "offset": "0x517e70",
       "fields": [
         {
           "name": "owner",
@@ -29011,7 +29161,7 @@
     {
       "name": "Api::OneMe::Types::StoryClicableLink",
       "ident": "StoryClicableLink",
-      "offset": "0x76b3e0",
+      "offset": "0x76d610",
       "fields": [
         {
           "name": "url",
@@ -29049,7 +29199,7 @@
     {
       "name": "Api::OneMe::Types::StoryDetailedStats",
       "ident": "StoryDetailedStats",
-      "offset": "0x4b4ce0",
+      "offset": "0x4b5490",
       "fields": [
         {
           "name": "userId",
@@ -29087,7 +29237,7 @@
     {
       "name": "Api::OneMe::Types::StoryItem",
       "ident": "StoryItem",
-      "offset": "0x76b500",
+      "offset": "0x76d730",
       "fields": [
         {
           "name": "id",
@@ -29291,7 +29441,7 @@
     {
       "name": "Api::OneMe::Types::StoryLayer",
       "ident": "StoryLayer",
-      "offset": "0x76ba00",
+      "offset": "0x76dc30",
       "fields": [
         {
           "name": "type",
@@ -29344,7 +29494,7 @@
     {
       "name": "Api::OneMe::Types::StoryLayerCoordinates",
       "ident": "StoryLayerCoordinates",
-      "offset": "0x76bb70",
+      "offset": "0x76dda0",
       "fields": [
         {
           "name": "x",
@@ -29427,7 +29577,7 @@
     {
       "name": "Api::OneMe::Types::StoryOwner",
       "ident": "StoryOwner",
-      "offset": "0x4b4df0",
+      "offset": "0x4b55a0",
       "fields": [
         {
           "name": "ownerId",
@@ -29465,7 +29615,7 @@
     {
       "name": "Api::OneMe::Types::StoryReaction",
       "ident": "StoryReaction",
-      "offset": "0x4b4ef0",
+      "offset": "0x4b56a0",
       "fields": [
         {
           "name": "reactionType",
@@ -29503,7 +29653,7 @@
     {
       "name": "Api::OneMe::Types::StoryStat",
       "ident": "StoryStat",
-      "offset": "0x4b5010",
+      "offset": "0x4b57c0",
       "fields": [
         {
           "name": "storyId",
@@ -29556,7 +29706,7 @@
     {
       "name": "Api::OneMe::Types::TextObject",
       "ident": "TextObject",
-      "offset": "0x13ee220",
+      "offset": "0x13ffa70",
       "fields": [
         {
           "name": "text",
@@ -29594,7 +29744,7 @@
     {
       "name": "Api::OneMe::Types::UpdateTimeSlot",
       "ident": "UpdateTimeSlot",
-      "offset": "0x517a20",
+      "offset": "0x5183f0",
       "fields": [
         {
           "name": "start",
@@ -29632,7 +29782,7 @@
     {
       "name": "Api::OneMe::Types::UserSettings",
       "ident": "UserSettings",
-      "offset": "0x517b10",
+      "offset": "0x5184e0",
       "fields": [
         {
           "name": "SHOW_READ_MARK",
@@ -29978,6 +30128,21 @@
           },
           "required": false,
           "recursive": false
+        },
+        {
+          "name": "RETURN_CHATS_FROM_ARCHIVE",
+          "type": {
+            "full": "std::optional<bool>",
+            "name": "bool",
+            "ident": null,
+            "optional": true,
+            "array": false,
+            "bytes": false,
+            "map": false,
+            "polymorphic": false
+          },
+          "required": false,
+          "recursive": false
         }
       ],
       "warn": null
@@ -29985,7 +30150,7 @@
     {
       "name": "Api::OneMe::Types::VideoCollage",
       "ident": "VideoCollage",
-      "offset": "0xb087a0",
+      "offset": "0xb0e8a0",
       "fields": [
         {
           "name": "url",
@@ -30068,7 +30233,7 @@
     {
       "name": "Api::OneMe::Types::VideoConference",
       "ident": "VideoConference",
-      "offset": "0xc328b0",
+      "offset": "0xc38bf0",
       "fields": [
         {
           "name": "owner",
@@ -30226,7 +30391,7 @@
     {
       "name": "Api::OneMe::Types::VideoConversation",
       "ident": "VideoConversation",
-      "offset": "0x518210",
+      "offset": "0x518c30",
       "fields": [
         {
           "name": "conversationId",
@@ -30324,7 +30489,7 @@
     {
       "name": "Api::OneMe::Types::VideoMessageArcLimits",
       "ident": "VideoMessageArcLimits",
-      "offset": "0x518480",
+      "offset": "0x518ea0",
       "fields": [
         {
           "name": "check_audio_codec",
@@ -30392,7 +30557,7 @@
     {
       "name": "Api::OneMe::Types::VideoMessageConfig",
       "ident": "VideoMessageConfig",
-      "offset": "0x518600",
+      "offset": "0x519020",
       "fields": [
         {
           "name": "audio_codec",
@@ -30505,7 +30670,7 @@
     {
       "name": "Api::OneMe::Types::WebAppEntry",
       "ident": "WebAppEntry",
-      "offset": "0x5189f0",
+      "offset": "0x519410",
       "fields": [
         {
           "name": "icon",
@@ -30573,7 +30738,7 @@
     {
       "name": "Api::OneMe::Types::WebpConfig",
       "ident": "WebpConfig",
-      "offset": "0x518b70",
+      "offset": "0x519590",
       "fields": [
         {
           "name": "size",
@@ -30656,7 +30821,7 @@
     {
       "name": "Api::OneMe::Types::WidgetContent",
       "ident": "WidgetContent",
-      "offset": "0x13eec90",
+      "offset": "0x14004e0",
       "fields": [
         {
           "name": "type",
@@ -30725,7 +30890,7 @@
     {
       "name": "Api::OneMe::Types::YMapConfig",
       "ident": "YMapConfig",
-      "offset": "0x518d40",
+      "offset": "0x519760",
       "fields": [
         {
           "name": "tile",
@@ -30789,7 +30954,7 @@
         "type": "std::string"
       },
       "base": {
-        "offset": "0x50ad10",
+        "offset": "0x50b520",
         "fields": [
           {
             "name": "_type",
@@ -30827,7 +30992,7 @@
         {
           "name": "Api::OneMe::Types::AppAttachment",
           "ident": "AppAttachment",
-          "offset": "0x1810690",
+          "offset": "0x1823c40",
           "fields": [
             {
               "name": "appId",
@@ -31047,7 +31212,7 @@
         {
           "name": "Api::OneMe::Types::AudioAttachment",
           "ident": "AudioAttachment",
-          "offset": "0x18108d0",
+          "offset": "0x1823e80",
           "fields": [
             {
               "name": "audioId",
@@ -31237,7 +31402,7 @@
         {
           "name": "Api::OneMe::Types::CallAttachment",
           "ident": "CallAttachment",
-          "offset": "0x1810c80",
+          "offset": "0x1824230",
           "fields": [
             {
               "name": "conversationId",
@@ -31457,7 +31622,7 @@
         {
           "name": "Api::OneMe::Types::ContactAttachment",
           "ident": "ContactAttachment",
-          "offset": "0x1810ee0",
+          "offset": "0x1824490",
           "fields": [
             {
               "name": "contactId",
@@ -31677,7 +31842,7 @@
         {
           "name": "Api::OneMe::Types::ControlAttachment",
           "ident": "ControlAttachment",
-          "offset": "0x1811110",
+          "offset": "0x18246c0",
           "fields": [
             {
               "name": "event",
@@ -32167,7 +32332,7 @@
         {
           "name": "Api::OneMe::Types::FileAttachment",
           "ident": "FileAttachment",
-          "offset": "0x1811600",
+          "offset": "0x1824bb0",
           "fields": [
             {
               "name": "fileId",
@@ -32359,7 +32524,7 @@
         {
           "name": "Api::OneMe::Types::GeoPositionAttachment",
           "ident": "GeoPositionAttachment",
-          "offset": "0x1811810",
+          "offset": "0x1824dc0",
           "fields": [
             {
               "name": "latitude",
@@ -32489,7 +32654,7 @@
         {
           "name": "Api::OneMe::Types::InlineKeyboardAttachment",
           "ident": "InlineKeyboardAttachment",
-          "offset": "0x1811950",
+          "offset": "0x1824f00",
           "fields": [
             {
               "name": "callbackId",
@@ -32589,7 +32754,7 @@
         {
           "name": "Api::OneMe::Types::PhotoAttachment",
           "ident": "PhotoAttachment",
-          "offset": "0x5af3a0",
+          "offset": "0x5afda0",
           "fields": [
             {
               "name": "photoId",
@@ -32959,7 +33124,7 @@
         {
           "name": "Api::OneMe::Types::PollAttachment",
           "ident": "PollAttachment",
-          "offset": "0x1811ab0",
+          "offset": "0x1825060",
           "fields": [
             {
               "name": "pollId",
@@ -33179,7 +33344,7 @@
         {
           "name": "Api::OneMe::Types::ReplyKeyboardAttachment",
           "ident": "ReplyKeyboardAttachment",
-          "offset": "0x1812140",
+          "offset": "0x18256f0",
           "fields": [
             {
               "name": "keyboard",
@@ -33279,7 +33444,7 @@
         {
           "name": "Api::OneMe::Types::ShareAttachment",
           "ident": "ShareAttachment",
-          "offset": "0x1812240",
+          "offset": "0x18257f0",
           "fields": [
             {
               "name": "shareId",
@@ -33561,7 +33726,7 @@
         {
           "name": "Api::OneMe::Types::StickerAttachment",
           "ident": "StickerAttachment",
-          "offset": "0x1812510",
+          "offset": "0x1825ac0",
           "fields": [
             {
               "name": "stickerId",
@@ -34081,7 +34246,7 @@
         {
           "name": "Api::OneMe::Types::StoryAttachment",
           "ident": "StoryAttachment",
-          "offset": "0x1812a40",
+          "offset": "0x1825ff0",
           "fields": [
             {
               "name": "owner",
@@ -34241,7 +34406,7 @@
         {
           "name": "Api::OneMe::Types::UnsupportedAttachment",
           "ident": "UnsupportedAttachment",
-          "offset": "0x13fb600",
+          "offset": "0x140d060",
           "fields": [],
           "all_fields": [
             {
@@ -34279,7 +34444,7 @@
         {
           "name": "Api::OneMe::Types::VideoAttachment",
           "ident": "VideoAttachment",
-          "offset": "0x1812db0",
+          "offset": "0x1826360",
           "fields": [
             {
               "name": "videoId",
@@ -34829,7 +34994,7 @@
         {
           "name": "Api::OneMe::Types::WidgetAttachment",
           "ident": "WidgetAttachment",
-          "offset": "0x1813310",
+          "offset": "0x18268c0",
           "fields": [
             {
               "name": "message",
@@ -34901,7 +35066,7 @@
         {
           "name": "Api::OneMe::Types::AppAttachment",
           "ident": "AppAttachment",
-          "offset": "0x1810690",
+          "offset": "0x1823c40",
           "fields": [
             {
               "name": "appId",
@@ -35120,7 +35285,7 @@
         {
           "name": "Api::OneMe::Types::AudioAttachment",
           "ident": "AudioAttachment",
-          "offset": "0x18108d0",
+          "offset": "0x1823e80",
           "fields": [
             {
               "name": "audioId",
@@ -35309,7 +35474,7 @@
         {
           "name": "Api::OneMe::Types::CallAttachment",
           "ident": "CallAttachment",
-          "offset": "0x1810c80",
+          "offset": "0x1824230",
           "fields": [
             {
               "name": "conversationId",
@@ -35528,7 +35693,7 @@
         {
           "name": "Api::OneMe::Types::ContactAttachment",
           "ident": "ContactAttachment",
-          "offset": "0x1810ee0",
+          "offset": "0x1824490",
           "fields": [
             {
               "name": "contactId",
@@ -35747,7 +35912,7 @@
         {
           "name": "Api::OneMe::Types::ControlAttachment",
           "ident": "ControlAttachment",
-          "offset": "0x1811110",
+          "offset": "0x18246c0",
           "fields": [
             {
               "name": "event",
@@ -36236,7 +36401,7 @@
         {
           "name": "Api::OneMe::Types::FileAttachment",
           "ident": "FileAttachment",
-          "offset": "0x1811600",
+          "offset": "0x1824bb0",
           "fields": [
             {
               "name": "fileId",
@@ -36427,7 +36592,7 @@
         {
           "name": "Api::OneMe::Types::GeoPositionAttachment",
           "ident": "GeoPositionAttachment",
-          "offset": "0x1811810",
+          "offset": "0x1824dc0",
           "fields": [
             {
               "name": "latitude",
@@ -36556,7 +36721,7 @@
         {
           "name": "Api::OneMe::Types::InlineKeyboardAttachment",
           "ident": "InlineKeyboardAttachment",
-          "offset": "0x1811950",
+          "offset": "0x1824f00",
           "fields": [
             {
               "name": "callbackId",
@@ -36655,7 +36820,7 @@
         {
           "name": "Api::OneMe::Types::PhotoAttachment",
           "ident": "PhotoAttachment",
-          "offset": "0x5af3a0",
+          "offset": "0x5afda0",
           "fields": [
             {
               "name": "photoId",
@@ -37024,7 +37189,7 @@
         {
           "name": "Api::OneMe::Types::PollAttachment",
           "ident": "PollAttachment",
-          "offset": "0x1811ab0",
+          "offset": "0x1825060",
           "fields": [
             {
               "name": "pollId",
@@ -37243,7 +37408,7 @@
         {
           "name": "Api::OneMe::Types::ReplyKeyboardAttachment",
           "ident": "ReplyKeyboardAttachment",
-          "offset": "0x1812140",
+          "offset": "0x18256f0",
           "fields": [
             {
               "name": "keyboard",
@@ -37342,7 +37507,7 @@
         {
           "name": "Api::OneMe::Types::ShareAttachment",
           "ident": "ShareAttachment",
-          "offset": "0x1812240",
+          "offset": "0x18257f0",
           "fields": [
             {
               "name": "shareId",
@@ -37623,7 +37788,7 @@
         {
           "name": "Api::OneMe::Types::StickerAttachment",
           "ident": "StickerAttachment",
-          "offset": "0x1812510",
+          "offset": "0x1825ac0",
           "fields": [
             {
               "name": "stickerId",
@@ -38142,7 +38307,7 @@
         {
           "name": "Api::OneMe::Types::StoryAttachment",
           "ident": "StoryAttachment",
-          "offset": "0x1812a40",
+          "offset": "0x1825ff0",
           "fields": [
             {
               "name": "owner",
@@ -38301,7 +38466,7 @@
         {
           "name": "Api::OneMe::Types::UnsupportedAttachment",
           "ident": "UnsupportedAttachment",
-          "offset": "0x13fb600",
+          "offset": "0x140d060",
           "fields": [],
           "all_fields": [
             {
@@ -38339,7 +38504,7 @@
         {
           "name": "Api::OneMe::Types::VideoAttachment",
           "ident": "VideoAttachment",
-          "offset": "0x1812db0",
+          "offset": "0x1826360",
           "fields": [
             {
               "name": "videoId",
@@ -38888,7 +39053,7 @@
         {
           "name": "Api::OneMe::Types::WidgetAttachment",
           "ident": "WidgetAttachment",
-          "offset": "0x1813310",
+          "offset": "0x18268c0",
           "fields": [
             {
               "name": "message",
@@ -38965,14 +39130,14 @@
       ],
       "discriminator": null,
       "base": {
-        "offset": "0x4b2930",
+        "offset": "0x4b30e0",
         "fields": []
       },
       "variants": [
         {
           "name": "Api::OneMe::Types::Log::AbStatusParams",
           "ident": "LogAbStatusParams",
-          "offset": "0x7116d0",
+          "offset": "0x713310",
           "fields": [
             {
               "name": "value",
@@ -39011,7 +39176,7 @@
         {
           "name": "Api::OneMe::Types::Log::AudioParams",
           "ident": "LogAudioParams",
-          "offset": "0x74b7e0",
+          "offset": "0x74da10",
           "fields": [
             {
               "name": "aid",
@@ -39261,7 +39426,7 @@
         {
           "name": "Api::OneMe::Types::Log::AudioTranscription",
           "ident": "LogAudioTranscription",
-          "offset": "0x7124e0",
+          "offset": "0x714120",
           "fields": [
             {
               "name": "message_id",
@@ -39511,7 +39676,7 @@
         {
           "name": "Api::OneMe::Types::Log::BannerParams",
           "ident": "LogBannerParams",
-          "offset": "0x718960",
+          "offset": "0x71a5a0",
           "fields": [
             {
               "name": "bannerType",
@@ -39641,7 +39806,7 @@
         {
           "name": "Api::OneMe::Types::Log::CallEventParams",
           "ident": "LogCallEventParams",
-          "offset": "0x71d2c0",
+          "offset": "0x71ef10",
           "fields": [
             {
               "name": "call_id",
@@ -39890,7 +40055,7 @@
         {
           "name": "Api::OneMe::Types::Log::ChatMessageLinkParams",
           "ident": "LogChatMessageLinkParams",
-          "offset": "0x726e80",
+          "offset": "0x7290c0",
           "fields": [
             {
               "name": "conversation_id",
@@ -39990,7 +40155,7 @@
         {
           "name": "Api::OneMe::Types::Log::ChatSuggestParams",
           "ident": "LogChatSuggestParams",
-          "offset": "0x729640",
+          "offset": "0x72b870",
           "fields": [
             {
               "name": "channel_id",
@@ -40149,7 +40314,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::AdditionalLinkActionMeta>",
           "ident": "LogClickParamsLogAdditionalLinkActionMeta",
-          "offset": "0x72f970",
+          "offset": "0x731ba0",
           "fields": [
             {
               "name": "screen",
@@ -40249,7 +40414,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::AdditionalLinkCreateMeta>",
           "ident": "LogClickParamsLogAdditionalLinkCreateMeta",
-          "offset": "0x72fad0",
+          "offset": "0x731d00",
           "fields": [
             {
               "name": "screen",
@@ -40349,7 +40514,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::CalloutScreenMeta>",
           "ident": "LogClickParamsLogCalloutScreenMeta",
-          "offset": "0x72fc70",
+          "offset": "0x731ea0",
           "fields": [
             {
               "name": "screen",
@@ -40449,7 +40614,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::ChannelCreationBotEntryMeta>",
           "ident": "LogClickParamsLogChannelCreationBotEntryMeta",
-          "offset": "0x72fe00",
+          "offset": "0x732030",
           "fields": [
             {
               "name": "screen",
@@ -40549,7 +40714,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::ForwardPostMeta>",
           "ident": "LogClickParamsLogForwardPostMeta",
-          "offset": "0x72ff90",
+          "offset": "0x7321c0",
           "fields": [
             {
               "name": "screen",
@@ -40649,7 +40814,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::GoToPinnedMessageMeta>",
           "ident": "LogClickParamsLogGoToPinnedMessageMeta",
-          "offset": "0x7300f0",
+          "offset": "0x732320",
           "fields": [
             {
               "name": "screen",
@@ -40749,7 +40914,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::InlineKeyboardActionsSourceMeta>",
           "ident": "LogClickParamsLogInlineKeyboardActionsSourceMeta",
-          "offset": "0x743780",
+          "offset": "0x7459b0",
           "fields": [
             {
               "name": "screen",
@@ -40849,7 +41014,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::No2faScreenMeta>",
           "ident": "LogClickParamsLogNo2faScreenMeta",
-          "offset": "0x730250",
+          "offset": "0x732480",
           "fields": [
             {
               "name": "screen",
@@ -40949,7 +41114,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::OpenBroadcatButtonMeta>",
           "ident": "LogClickParamsLogOpenBroadcatButtonMeta",
-          "offset": "0x7303e0",
+          "offset": "0x732610",
           "fields": [
             {
               "name": "screen",
@@ -41049,7 +41214,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::ProfileButtonMeta>",
           "ident": "LogClickParamsLogProfileButtonMeta",
-          "offset": "0x730540",
+          "offset": "0x732770",
           "fields": [
             {
               "name": "screen",
@@ -41148,7 +41313,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::Reset2faMeta>",
           "ident": "LogClickParamsLogReset2faMeta",
-          "offset": "0x7306a0",
+          "offset": "0x7328d0",
           "fields": [
             {
               "name": "screen",
@@ -41248,7 +41413,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::SearchClickMeta>",
           "ident": "LogClickParamsLogSearchClickMeta",
-          "offset": "0x730830",
+          "offset": "0x732a60",
           "fields": [
             {
               "name": "screen",
@@ -41347,7 +41512,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::StoryLinkCopyMeta>",
           "ident": "LogClickParamsLogStoryLinkCopyMeta",
-          "offset": "0x730990",
+          "offset": "0x732bc0",
           "fields": [
             {
               "name": "screen",
@@ -41447,7 +41612,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::StoryLinkMeta>",
           "ident": "LogClickParamsLogStoryLinkMeta",
-          "offset": "0x730af0",
+          "offset": "0x732d20",
           "fields": [
             {
               "name": "screen",
@@ -41547,7 +41712,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::VideoSpeedChangeMeta>",
           "ident": "LogClickParamsLogVideoSpeedChangeMeta",
-          "offset": "0x730c50",
+          "offset": "0x732e80",
           "fields": [
             {
               "name": "screen",
@@ -41647,7 +41812,7 @@
         {
           "name": "Api::OneMe::Types::Log::ContactOrBlockParams",
           "ident": "LogContactOrBlockParams",
-          "offset": "0x17fb2d0",
+          "offset": "0x180e880",
           "fields": [
             {
               "name": "MESSAGE_CLICKABLE_ELEMENT_ACTIONS",
@@ -42406,7 +42571,7 @@
         {
           "name": "Api::OneMe::Types::Log::ContextMenuParams",
           "ident": "LogContextMenuParams",
-          "offset": "0x7402a0",
+          "offset": "0x7424d0",
           "fields": [
             {
               "name": "screen",
@@ -42505,7 +42670,7 @@
         {
           "name": "Api::OneMe::Types::Log::InformerParams",
           "ident": "LogInformerParams",
-          "offset": "0x7417d0",
+          "offset": "0x743a00",
           "fields": [
             {
               "name": "informer_id",
@@ -42604,7 +42769,7 @@
         {
           "name": "Api::OneMe::Types::Log::InviteParams",
           "ident": "LogInviteParams",
-          "offset": "0x746390",
+          "offset": "0x7485c0",
           "fields": [
             {
               "name": "screen",
@@ -42763,7 +42928,7 @@
         {
           "name": "Api::OneMe::Types::Log::LogEventParams",
           "ident": "LogLogEventParams",
-          "offset": "0x17fab60",
+          "offset": "0x180e110",
           "fields": [
             {
               "name": "msg",
@@ -42832,7 +42997,7 @@
         {
           "name": "Api::OneMe::Types::Log::MediaEditingParams",
           "ident": "LogMediaEditingParams",
-          "offset": "0x748a00",
+          "offset": "0x74ac30",
           "fields": [
             {
               "name": "media_type",
@@ -42871,7 +43036,7 @@
         {
           "name": "Api::OneMe::Types::Log::MediaEditingToolParams",
           "ident": "LogMediaEditingToolParams",
-          "offset": "0x748aa0",
+          "offset": "0x74acd0",
           "fields": [
             {
               "name": "media_type",
@@ -42940,7 +43105,7 @@
         {
           "name": "Api::OneMe::Types::Log::MessageClickableElementParams",
           "ident": "LogMessageClickableElementParams",
-          "offset": "0x73d190",
+          "offset": "0x73f3c0",
           "fields": [
             {
               "name": "message_id",
@@ -43190,7 +43355,7 @@
         {
           "name": "Api::OneMe::Types::Log::MessageSendParams",
           "ident": "LogMessageSendParams",
-          "offset": "0x74fa00",
+          "offset": "0x751c30",
           "fields": [
             {
               "name": "properties",
@@ -43319,7 +43484,7 @@
         {
           "name": "Api::OneMe::Types::Log::NavEventParams",
           "ident": "LogNavEventParams",
-          "offset": "0x753370",
+          "offset": "0x7555a0",
           "fields": [
             {
               "name": "action_id",
@@ -43568,7 +43733,7 @@
         {
           "name": "Api::OneMe::Types::Log::OrganizationInfoParams",
           "ident": "LogOrganizationInfoParams",
-          "offset": "0x754ed0",
+          "offset": "0x757100",
           "fields": [
             {
               "name": "org_id",
@@ -43788,7 +43953,7 @@
         {
           "name": "Api::OneMe::Types::Log::PermissionChangedParams",
           "ident": "LogPermissionChangedParams",
-          "offset": "0x7589f0",
+          "offset": "0x75ac20",
           "fields": [
             {
               "name": "pType",
@@ -43887,7 +44052,7 @@
         {
           "name": "Api::OneMe::Types::Log::PermissionStatusParams",
           "ident": "LogPermissionStatusParams",
-          "offset": "0x758d10",
+          "offset": "0x75af40",
           "fields": [
             {
               "name": "permissions",
@@ -43926,7 +44091,7 @@
         {
           "name": "Api::OneMe::Types::Log::PresenceMessageCounterParams",
           "ident": "LogPresenceMessageCounterParams",
-          "offset": "0x75b040",
+          "offset": "0x75d270",
           "fields": [
             {
               "name": "online_contact_opened",
@@ -44175,7 +44340,7 @@
         {
           "name": "Api::OneMe::Types::Log::ProfileClickableElementParams",
           "ident": "LogProfileClickableElementParams",
-          "offset": "0x73d480",
+          "offset": "0x73f6b0",
           "fields": [
             {
               "name": "element_type",
@@ -44274,7 +44439,7 @@
         {
           "name": "Api::OneMe::Types::Log::QrAuthParams",
           "ident": "LogQrAuthParams",
-          "offset": "0x7150e0",
+          "offset": "0x716d20",
           "fields": [
             {
               "name": "action",
@@ -44554,7 +44719,7 @@
         {
           "name": "Api::OneMe::Types::Log::RegistrationEventParams",
           "ident": "LogRegistrationEventParams",
-          "offset": "0x75c3b0",
+          "offset": "0x75e5e0",
           "fields": [
             {
               "name": "screen",
@@ -44713,7 +44878,7 @@
         {
           "name": "Api::OneMe::Types::Log::ReportBannerActionsParams",
           "ident": "LogReportBannerActionsParams",
-          "offset": "0x75db30",
+          "offset": "0x75fd60",
           "fields": [
             {
               "name": "conversation_type",
@@ -44782,7 +44947,7 @@
         {
           "name": "Api::OneMe::Types::Log::SearchEventParams",
           "ident": "LogSearchEventParams",
-          "offset": "0x75f370",
+          "offset": "0x7615a0",
           "fields": [
             {
               "name": "inputQuery",
@@ -44882,7 +45047,7 @@
         {
           "name": "Api::OneMe::Types::Log::Settings2FAParams",
           "ident": "LogSettings2FAParams",
-          "offset": "0x762c20",
+          "offset": "0x764e50",
           "fields": [
             {
               "name": "paramValue",
@@ -44921,7 +45086,7 @@
         {
           "name": "Api::OneMe::Types::Log::SettingsBackgoundParams",
           "ident": "LogSettingsBackgoundParams",
-          "offset": "0x762cf0",
+          "offset": "0x764f20",
           "fields": [
             {
               "name": "settingsType",
@@ -45021,7 +45186,7 @@
         {
           "name": "Api::OneMe::Types::Log::SettingsTextSizeParams",
           "ident": "LogSettingsTextSizeParams",
-          "offset": "0x762f70",
+          "offset": "0x7651a0",
           "fields": [
             {
               "name": "settingsType",
@@ -45091,7 +45256,7 @@
         {
           "name": "Api::OneMe::Types::Log::SettingsThemeParams",
           "ident": "LogSettingsThemeParams",
-          "offset": "0x763210",
+          "offset": "0x765440",
           "fields": [
             {
               "name": "settingsType",
@@ -45191,7 +45356,7 @@
         {
           "name": "Api::OneMe::Types::Log::StickerSendParams",
           "ident": "LogStickerSendParams",
-          "offset": "0x767320",
+          "offset": "0x769550",
           "fields": [
             {
               "name": "screen",
@@ -45320,7 +45485,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoriesParams",
           "ident": "LogStoriesParams",
-          "offset": "0x76b0e0",
+          "offset": "0x76d310",
           "fields": [
             {
               "name": "story_id",
@@ -45569,7 +45734,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryLinkCopyMeta",
           "ident": "LogStoryLinkCopyMeta",
-          "offset": "0x7316d0",
+          "offset": "0x733900",
           "fields": [
             {
               "name": "storyId",
@@ -45698,7 +45863,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryLinkMeta",
           "ident": "LogStoryLinkMeta",
-          "offset": "0x731870",
+          "offset": "0x733aa0",
           "fields": [
             {
               "name": "storyId",
@@ -45857,7 +46022,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryParams",
           "ident": "LogStoryParams",
-          "offset": "0x74bad0",
+          "offset": "0x74dd00",
           "fields": [
             {
               "name": "at",
@@ -46077,7 +46242,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryViewerPerformanceParams",
           "ident": "LogStoryViewerPerformanceParams",
-          "offset": "0x7721f0",
+          "offset": "0x774420",
           "fields": [
             {
               "name": "properties",
@@ -46207,7 +46372,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnknownCallerAlertParams",
           "ident": "LogUnknownCallerAlertParams",
-          "offset": "0x17fb2d0",
+          "offset": "0x180e880",
           "fields": [
             {
               "name": "MESSAGE_CLICKABLE_ELEMENT_ACTIONS",
@@ -46966,7 +47131,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnknownContactInteractionParams",
           "ident": "LogUnknownContactInteractionParams",
-          "offset": "0x777750",
+          "offset": "0x779980",
           "fields": [
             {
               "name": "UIElementType",
@@ -47095,7 +47260,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnsafeFilesAlertParams",
           "ident": "LogUnsafeFilesAlertParams",
-          "offset": "0x778e40",
+          "offset": "0x77b070",
           "fields": [
             {
               "name": "conversationType",
@@ -47165,7 +47330,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnsafeUrlAlertParams",
           "ident": "LogUnsafeUrlAlertParams",
-          "offset": "0x77a930",
+          "offset": "0x77cb60",
           "fields": [
             {
               "name": "UIElementType",
@@ -47235,7 +47400,7 @@
         {
           "name": "Api::OneMe::Types::Log::UploadParams",
           "ident": "LogUploadParams",
-          "offset": "0x77d4f0",
+          "offset": "0x77f720",
           "fields": [
             {
               "name": "properties",
@@ -47365,7 +47530,7 @@
         {
           "name": "Api::OneMe::Types::Log::VideoMessageParams",
           "ident": "LogVideoMessageParams",
-          "offset": "0x7803f0",
+          "offset": "0x782620",
           "fields": [
             {
               "name": "local_message_id",
@@ -47554,7 +47719,7 @@
         {
           "name": "Api::OneMe::Types::Log::VideoParams",
           "ident": "LogVideoParams",
-          "offset": "0x74bd90",
+          "offset": "0x74dfc0",
           "fields": [
             {
               "name": "vid",
@@ -47864,7 +48029,7 @@
         {
           "name": "Api::OneMe::Types::Log::WebAppActionsParams",
           "ident": "LogWebAppActionsParams",
-          "offset": "0x782e60",
+          "offset": "0x785090",
           "fields": [
             {
               "name": "botId",
@@ -48023,7 +48188,7 @@
         {
           "name": "Api::OneMe::Types::Log::WebAppBridgeParams",
           "ident": "LogWebAppBridgeParams",
-          "offset": "0x784940",
+          "offset": "0x786b70",
           "fields": [
             {
               "name": "botId",
@@ -48214,7 +48379,7 @@
         {
           "name": "Api::OneMe::Types::Log::AbStatusParams",
           "ident": "LogAbStatusParams",
-          "offset": "0x7116d0",
+          "offset": "0x713310",
           "fields": [
             {
               "name": "value",
@@ -48253,7 +48418,7 @@
         {
           "name": "Api::OneMe::Types::Log::AudioParams",
           "ident": "LogAudioParams",
-          "offset": "0x74b7e0",
+          "offset": "0x74da10",
           "fields": [
             {
               "name": "aid",
@@ -48502,7 +48667,7 @@
         {
           "name": "Api::OneMe::Types::Log::AudioTranscription",
           "ident": "LogAudioTranscription",
-          "offset": "0x7124e0",
+          "offset": "0x714120",
           "fields": [
             {
               "name": "message_id",
@@ -48751,7 +48916,7 @@
         {
           "name": "Api::OneMe::Types::Log::BannerParams",
           "ident": "LogBannerParams",
-          "offset": "0x718960",
+          "offset": "0x71a5a0",
           "fields": [
             {
               "name": "bannerType",
@@ -48880,7 +49045,7 @@
         {
           "name": "Api::OneMe::Types::Log::CallEventParams",
           "ident": "LogCallEventParams",
-          "offset": "0x71d2c0",
+          "offset": "0x71ef10",
           "fields": [
             {
               "name": "call_id",
@@ -49129,7 +49294,7 @@
         {
           "name": "Api::OneMe::Types::Log::ChatMessageLinkParams",
           "ident": "LogChatMessageLinkParams",
-          "offset": "0x726e80",
+          "offset": "0x7290c0",
           "fields": [
             {
               "name": "conversation_id",
@@ -49228,7 +49393,7 @@
         {
           "name": "Api::OneMe::Types::Log::ChatSuggestParams",
           "ident": "LogChatSuggestParams",
-          "offset": "0x729640",
+          "offset": "0x72b870",
           "fields": [
             {
               "name": "channel_id",
@@ -49387,7 +49552,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::AdditionalLinkActionMeta>",
           "ident": "LogClickParamsLogAdditionalLinkActionMeta",
-          "offset": "0x72f970",
+          "offset": "0x731ba0",
           "fields": [
             {
               "name": "screen",
@@ -49486,7 +49651,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::AdditionalLinkCreateMeta>",
           "ident": "LogClickParamsLogAdditionalLinkCreateMeta",
-          "offset": "0x72fad0",
+          "offset": "0x731d00",
           "fields": [
             {
               "name": "screen",
@@ -49585,7 +49750,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::CalloutScreenMeta>",
           "ident": "LogClickParamsLogCalloutScreenMeta",
-          "offset": "0x72fc70",
+          "offset": "0x731ea0",
           "fields": [
             {
               "name": "screen",
@@ -49684,7 +49849,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::ChannelCreationBotEntryMeta>",
           "ident": "LogClickParamsLogChannelCreationBotEntryMeta",
-          "offset": "0x72fe00",
+          "offset": "0x732030",
           "fields": [
             {
               "name": "screen",
@@ -49783,7 +49948,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::ForwardPostMeta>",
           "ident": "LogClickParamsLogForwardPostMeta",
-          "offset": "0x72ff90",
+          "offset": "0x7321c0",
           "fields": [
             {
               "name": "screen",
@@ -49882,7 +50047,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::GoToPinnedMessageMeta>",
           "ident": "LogClickParamsLogGoToPinnedMessageMeta",
-          "offset": "0x7300f0",
+          "offset": "0x732320",
           "fields": [
             {
               "name": "screen",
@@ -49981,7 +50146,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::InlineKeyboardActionsSourceMeta>",
           "ident": "LogClickParamsLogInlineKeyboardActionsSourceMeta",
-          "offset": "0x743780",
+          "offset": "0x7459b0",
           "fields": [
             {
               "name": "screen",
@@ -50080,7 +50245,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::No2faScreenMeta>",
           "ident": "LogClickParamsLogNo2faScreenMeta",
-          "offset": "0x730250",
+          "offset": "0x732480",
           "fields": [
             {
               "name": "screen",
@@ -50179,7 +50344,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::OpenBroadcatButtonMeta>",
           "ident": "LogClickParamsLogOpenBroadcatButtonMeta",
-          "offset": "0x7303e0",
+          "offset": "0x732610",
           "fields": [
             {
               "name": "screen",
@@ -50278,7 +50443,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::ProfileButtonMeta>",
           "ident": "LogClickParamsLogProfileButtonMeta",
-          "offset": "0x730540",
+          "offset": "0x732770",
           "fields": [
             {
               "name": "screen",
@@ -50377,7 +50542,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::Reset2faMeta>",
           "ident": "LogClickParamsLogReset2faMeta",
-          "offset": "0x7306a0",
+          "offset": "0x7328d0",
           "fields": [
             {
               "name": "screen",
@@ -50476,7 +50641,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::SearchClickMeta>",
           "ident": "LogClickParamsLogSearchClickMeta",
-          "offset": "0x730830",
+          "offset": "0x732a60",
           "fields": [
             {
               "name": "screen",
@@ -50575,7 +50740,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::StoryLinkCopyMeta>",
           "ident": "LogClickParamsLogStoryLinkCopyMeta",
-          "offset": "0x730990",
+          "offset": "0x732bc0",
           "fields": [
             {
               "name": "screen",
@@ -50674,7 +50839,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::StoryLinkMeta>",
           "ident": "LogClickParamsLogStoryLinkMeta",
-          "offset": "0x730af0",
+          "offset": "0x732d20",
           "fields": [
             {
               "name": "screen",
@@ -50773,7 +50938,7 @@
         {
           "name": "Api::OneMe::Types::Log::ClickParams<Api::OneMe::Types::Log::VideoSpeedChangeMeta>",
           "ident": "LogClickParamsLogVideoSpeedChangeMeta",
-          "offset": "0x730c50",
+          "offset": "0x732e80",
           "fields": [
             {
               "name": "screen",
@@ -50872,7 +51037,7 @@
         {
           "name": "Api::OneMe::Types::Log::ContactOrBlockParams",
           "ident": "LogContactOrBlockParams",
-          "offset": "0x17fb2d0",
+          "offset": "0x180e880",
           "fields": [
             {
               "name": "MESSAGE_CLICKABLE_ELEMENT_ACTIONS",
@@ -51631,7 +51796,7 @@
         {
           "name": "Api::OneMe::Types::Log::ContextMenuParams",
           "ident": "LogContextMenuParams",
-          "offset": "0x7402a0",
+          "offset": "0x7424d0",
           "fields": [
             {
               "name": "screen",
@@ -51730,7 +51895,7 @@
         {
           "name": "Api::OneMe::Types::Log::InformerParams",
           "ident": "LogInformerParams",
-          "offset": "0x7417d0",
+          "offset": "0x743a00",
           "fields": [
             {
               "name": "informer_id",
@@ -51829,7 +51994,7 @@
         {
           "name": "Api::OneMe::Types::Log::InviteParams",
           "ident": "LogInviteParams",
-          "offset": "0x746390",
+          "offset": "0x7485c0",
           "fields": [
             {
               "name": "screen",
@@ -51988,7 +52153,7 @@
         {
           "name": "Api::OneMe::Types::Log::LogEventParams",
           "ident": "LogLogEventParams",
-          "offset": "0x17fab60",
+          "offset": "0x180e110",
           "fields": [
             {
               "name": "msg",
@@ -52057,7 +52222,7 @@
         {
           "name": "Api::OneMe::Types::Log::MediaEditingParams",
           "ident": "LogMediaEditingParams",
-          "offset": "0x748a00",
+          "offset": "0x74ac30",
           "fields": [
             {
               "name": "media_type",
@@ -52096,7 +52261,7 @@
         {
           "name": "Api::OneMe::Types::Log::MediaEditingToolParams",
           "ident": "LogMediaEditingToolParams",
-          "offset": "0x748aa0",
+          "offset": "0x74acd0",
           "fields": [
             {
               "name": "media_type",
@@ -52165,7 +52330,7 @@
         {
           "name": "Api::OneMe::Types::Log::MessageClickableElementParams",
           "ident": "LogMessageClickableElementParams",
-          "offset": "0x73d190",
+          "offset": "0x73f3c0",
           "fields": [
             {
               "name": "message_id",
@@ -52414,7 +52579,7 @@
         {
           "name": "Api::OneMe::Types::Log::MessageSendParams",
           "ident": "LogMessageSendParams",
-          "offset": "0x74fa00",
+          "offset": "0x751c30",
           "fields": [
             {
               "name": "properties",
@@ -52543,7 +52708,7 @@
         {
           "name": "Api::OneMe::Types::Log::NavEventParams",
           "ident": "LogNavEventParams",
-          "offset": "0x753370",
+          "offset": "0x7555a0",
           "fields": [
             {
               "name": "action_id",
@@ -52792,7 +52957,7 @@
         {
           "name": "Api::OneMe::Types::Log::OrganizationInfoParams",
           "ident": "LogOrganizationInfoParams",
-          "offset": "0x754ed0",
+          "offset": "0x757100",
           "fields": [
             {
               "name": "org_id",
@@ -53011,7 +53176,7 @@
         {
           "name": "Api::OneMe::Types::Log::PermissionChangedParams",
           "ident": "LogPermissionChangedParams",
-          "offset": "0x7589f0",
+          "offset": "0x75ac20",
           "fields": [
             {
               "name": "pType",
@@ -53110,7 +53275,7 @@
         {
           "name": "Api::OneMe::Types::Log::PermissionStatusParams",
           "ident": "LogPermissionStatusParams",
-          "offset": "0x758d10",
+          "offset": "0x75af40",
           "fields": [
             {
               "name": "permissions",
@@ -53149,7 +53314,7 @@
         {
           "name": "Api::OneMe::Types::Log::PresenceMessageCounterParams",
           "ident": "LogPresenceMessageCounterParams",
-          "offset": "0x75b040",
+          "offset": "0x75d270",
           "fields": [
             {
               "name": "online_contact_opened",
@@ -53398,7 +53563,7 @@
         {
           "name": "Api::OneMe::Types::Log::ProfileClickableElementParams",
           "ident": "LogProfileClickableElementParams",
-          "offset": "0x73d480",
+          "offset": "0x73f6b0",
           "fields": [
             {
               "name": "element_type",
@@ -53497,7 +53662,7 @@
         {
           "name": "Api::OneMe::Types::Log::QrAuthParams",
           "ident": "LogQrAuthParams",
-          "offset": "0x7150e0",
+          "offset": "0x716d20",
           "fields": [
             {
               "name": "action",
@@ -53776,7 +53941,7 @@
         {
           "name": "Api::OneMe::Types::Log::RegistrationEventParams",
           "ident": "LogRegistrationEventParams",
-          "offset": "0x75c3b0",
+          "offset": "0x75e5e0",
           "fields": [
             {
               "name": "screen",
@@ -53935,7 +54100,7 @@
         {
           "name": "Api::OneMe::Types::Log::ReportBannerActionsParams",
           "ident": "LogReportBannerActionsParams",
-          "offset": "0x75db30",
+          "offset": "0x75fd60",
           "fields": [
             {
               "name": "conversation_type",
@@ -54004,7 +54169,7 @@
         {
           "name": "Api::OneMe::Types::Log::SearchEventParams",
           "ident": "LogSearchEventParams",
-          "offset": "0x75f370",
+          "offset": "0x7615a0",
           "fields": [
             {
               "name": "inputQuery",
@@ -54103,7 +54268,7 @@
         {
           "name": "Api::OneMe::Types::Log::Settings2FAParams",
           "ident": "LogSettings2FAParams",
-          "offset": "0x762c20",
+          "offset": "0x764e50",
           "fields": [
             {
               "name": "paramValue",
@@ -54142,7 +54307,7 @@
         {
           "name": "Api::OneMe::Types::Log::SettingsBackgoundParams",
           "ident": "LogSettingsBackgoundParams",
-          "offset": "0x762cf0",
+          "offset": "0x764f20",
           "fields": [
             {
               "name": "settingsType",
@@ -54241,7 +54406,7 @@
         {
           "name": "Api::OneMe::Types::Log::SettingsTextSizeParams",
           "ident": "LogSettingsTextSizeParams",
-          "offset": "0x762f70",
+          "offset": "0x7651a0",
           "fields": [
             {
               "name": "settingsType",
@@ -54310,7 +54475,7 @@
         {
           "name": "Api::OneMe::Types::Log::SettingsThemeParams",
           "ident": "LogSettingsThemeParams",
-          "offset": "0x763210",
+          "offset": "0x765440",
           "fields": [
             {
               "name": "settingsType",
@@ -54409,7 +54574,7 @@
         {
           "name": "Api::OneMe::Types::Log::StickerSendParams",
           "ident": "LogStickerSendParams",
-          "offset": "0x767320",
+          "offset": "0x769550",
           "fields": [
             {
               "name": "screen",
@@ -54538,7 +54703,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoriesParams",
           "ident": "LogStoriesParams",
-          "offset": "0x76b0e0",
+          "offset": "0x76d310",
           "fields": [
             {
               "name": "story_id",
@@ -54787,7 +54952,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryLinkCopyMeta",
           "ident": "LogStoryLinkCopyMeta",
-          "offset": "0x7316d0",
+          "offset": "0x733900",
           "fields": [
             {
               "name": "storyId",
@@ -54916,7 +55081,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryLinkMeta",
           "ident": "LogStoryLinkMeta",
-          "offset": "0x731870",
+          "offset": "0x733aa0",
           "fields": [
             {
               "name": "storyId",
@@ -55075,7 +55240,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryParams",
           "ident": "LogStoryParams",
-          "offset": "0x74bad0",
+          "offset": "0x74dd00",
           "fields": [
             {
               "name": "at",
@@ -55294,7 +55459,7 @@
         {
           "name": "Api::OneMe::Types::Log::StoryViewerPerformanceParams",
           "ident": "LogStoryViewerPerformanceParams",
-          "offset": "0x7721f0",
+          "offset": "0x774420",
           "fields": [
             {
               "name": "properties",
@@ -55423,7 +55588,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnknownCallerAlertParams",
           "ident": "LogUnknownCallerAlertParams",
-          "offset": "0x17fb2d0",
+          "offset": "0x180e880",
           "fields": [
             {
               "name": "MESSAGE_CLICKABLE_ELEMENT_ACTIONS",
@@ -56182,7 +56347,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnknownContactInteractionParams",
           "ident": "LogUnknownContactInteractionParams",
-          "offset": "0x777750",
+          "offset": "0x779980",
           "fields": [
             {
               "name": "UIElementType",
@@ -56311,7 +56476,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnsafeFilesAlertParams",
           "ident": "LogUnsafeFilesAlertParams",
-          "offset": "0x778e40",
+          "offset": "0x77b070",
           "fields": [
             {
               "name": "conversationType",
@@ -56380,7 +56545,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnsafeUrlAlertParams",
           "ident": "LogUnsafeUrlAlertParams",
-          "offset": "0x77a930",
+          "offset": "0x77cb60",
           "fields": [
             {
               "name": "UIElementType",
@@ -56449,7 +56614,7 @@
         {
           "name": "Api::OneMe::Types::Log::UploadParams",
           "ident": "LogUploadParams",
-          "offset": "0x77d4f0",
+          "offset": "0x77f720",
           "fields": [
             {
               "name": "properties",
@@ -56578,7 +56743,7 @@
         {
           "name": "Api::OneMe::Types::Log::VideoMessageParams",
           "ident": "LogVideoMessageParams",
-          "offset": "0x7803f0",
+          "offset": "0x782620",
           "fields": [
             {
               "name": "local_message_id",
@@ -56767,7 +56932,7 @@
         {
           "name": "Api::OneMe::Types::Log::VideoParams",
           "ident": "LogVideoParams",
-          "offset": "0x74bd90",
+          "offset": "0x74dfc0",
           "fields": [
             {
               "name": "vid",
@@ -57076,7 +57241,7 @@
         {
           "name": "Api::OneMe::Types::Log::WebAppActionsParams",
           "ident": "LogWebAppActionsParams",
-          "offset": "0x782e60",
+          "offset": "0x785090",
           "fields": [
             {
               "name": "botId",
@@ -57235,7 +57400,7 @@
         {
           "name": "Api::OneMe::Types::Log::WebAppBridgeParams",
           "ident": "LogWebAppBridgeParams",
-          "offset": "0x784940",
+          "offset": "0x786b70",
           "fields": [
             {
               "name": "botId",
@@ -57431,7 +57596,7 @@
       ],
       "discriminator": null,
       "base": {
-        "offset": "0x777750",
+        "offset": "0x779980",
         "fields": [
           {
             "name": "UIElementType",
@@ -57500,7 +57665,7 @@
         {
           "name": "Api::OneMe::Types::Log::ContactOrBlockParams",
           "ident": "LogContactOrBlockParams",
-          "offset": "0x17fb2d0",
+          "offset": "0x180e880",
           "fields": [
             {
               "name": "MESSAGE_CLICKABLE_ELEMENT_ACTIONS",
@@ -58319,7 +58484,7 @@
         {
           "name": "Api::OneMe::Types::Log::UnknownCallerAlertParams",
           "ident": "LogUnknownCallerAlertParams",
-          "offset": "0x17fb2d0",
+          "offset": "0x180e880",
           "fields": [
             {
               "name": "MESSAGE_CLICKABLE_ELEMENT_ACTIONS",
@@ -59149,7 +59314,7 @@
         "type": "std::string"
       },
       "base": {
-        "offset": "0x9d83e0",
+        "offset": "0x9da4b0",
         "fields": [
           {
             "name": "_type",
@@ -59187,7 +59352,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::AudioAttachment",
           "ident": "OutgoingAudioAttachment",
-          "offset": "0x1462c80",
+          "offset": "0x1474740",
           "fields": [
             {
               "name": "token",
@@ -59317,7 +59482,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::ContactAttachment",
           "ident": "OutgoingContactAttachment",
-          "offset": "0x1462dd0",
+          "offset": "0x1474890",
           "fields": [
             {
               "name": "contactId",
@@ -59387,7 +59552,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::ControlAttachment",
           "ident": "OutgoingControlAttachment",
-          "offset": "0x1462e70",
+          "offset": "0x1474930",
           "fields": [
             {
               "name": "event",
@@ -59577,7 +59742,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::FileAttachment",
           "ident": "OutgoingFileAttachment",
-          "offset": "0x1463080",
+          "offset": "0x1474b40",
           "fields": [
             {
               "name": "token",
@@ -59647,7 +59812,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::GeoPositionAttachment",
           "ident": "OutgoingGeoPositionAttachment",
-          "offset": "0x1463120",
+          "offset": "0x1474be0",
           "fields": [
             {
               "name": "latitude",
@@ -59777,7 +59942,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::PhotoAttachment",
           "ident": "OutgoingPhotoAttachment",
-          "offset": "0x1463280",
+          "offset": "0x1474d40",
           "fields": [
             {
               "name": "photoToken",
@@ -59847,7 +60012,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::PollAttachment",
           "ident": "OutgoingPollAttachment",
-          "offset": "0x146ffd0",
+          "offset": "0x1481aa0",
           "fields": [
             {
               "name": "pollId",
@@ -60007,7 +60172,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::ShareAttachment",
           "ident": "OutgoingShareAttachment",
-          "offset": "0x1463320",
+          "offset": "0x1474de0",
           "fields": [
             {
               "name": "shareId",
@@ -60106,7 +60271,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::StickerAttachment",
           "ident": "OutgoingStickerAttachment",
-          "offset": "0x1463430",
+          "offset": "0x1474ef0",
           "fields": [
             {
               "name": "stickerId",
@@ -60176,7 +60341,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::StoryAttachment",
           "ident": "OutgoingStoryAttachment",
-          "offset": "0x14634d0",
+          "offset": "0x1474f90",
           "fields": [
             {
               "name": "owner",
@@ -60276,7 +60441,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::VideoAttachment",
           "ident": "OutgoingVideoAttachment",
-          "offset": "0x14635f0",
+          "offset": "0x14750b0",
           "fields": [
             {
               "name": "token",
@@ -60438,7 +60603,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::AudioAttachment",
           "ident": "OutgoingAudioAttachment",
-          "offset": "0x1462c80",
+          "offset": "0x1474740",
           "fields": [
             {
               "name": "token",
@@ -60567,7 +60732,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::ContactAttachment",
           "ident": "OutgoingContactAttachment",
-          "offset": "0x1462dd0",
+          "offset": "0x1474890",
           "fields": [
             {
               "name": "contactId",
@@ -60636,7 +60801,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::ControlAttachment",
           "ident": "OutgoingControlAttachment",
-          "offset": "0x1462e70",
+          "offset": "0x1474930",
           "fields": [
             {
               "name": "event",
@@ -60825,7 +60990,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::FileAttachment",
           "ident": "OutgoingFileAttachment",
-          "offset": "0x1463080",
+          "offset": "0x1474b40",
           "fields": [
             {
               "name": "token",
@@ -60894,7 +61059,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::GeoPositionAttachment",
           "ident": "OutgoingGeoPositionAttachment",
-          "offset": "0x1463120",
+          "offset": "0x1474be0",
           "fields": [
             {
               "name": "latitude",
@@ -61023,7 +61188,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::PhotoAttachment",
           "ident": "OutgoingPhotoAttachment",
-          "offset": "0x1463280",
+          "offset": "0x1474d40",
           "fields": [
             {
               "name": "photoToken",
@@ -61092,7 +61257,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::PollAttachment",
           "ident": "OutgoingPollAttachment",
-          "offset": "0x146ffd0",
+          "offset": "0x1481aa0",
           "fields": [
             {
               "name": "pollId",
@@ -61251,7 +61416,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::ShareAttachment",
           "ident": "OutgoingShareAttachment",
-          "offset": "0x1463320",
+          "offset": "0x1474de0",
           "fields": [
             {
               "name": "shareId",
@@ -61350,7 +61515,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::StickerAttachment",
           "ident": "OutgoingStickerAttachment",
-          "offset": "0x1463430",
+          "offset": "0x1474ef0",
           "fields": [
             {
               "name": "stickerId",
@@ -61419,7 +61584,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::StoryAttachment",
           "ident": "OutgoingStoryAttachment",
-          "offset": "0x14634d0",
+          "offset": "0x1474f90",
           "fields": [
             {
               "name": "owner",
@@ -61518,7 +61683,7 @@
         {
           "name": "Api::OneMe::Types::Outgoing::VideoAttachment",
           "ident": "OutgoingVideoAttachment",
-          "offset": "0x14635f0",
+          "offset": "0x14750b0",
           "fields": [
             {
               "name": "token",
@@ -61702,25 +61867,25 @@
       "wait.for.admin": 4
     },
     "UserSettings": {
-      "channelTools/channelHubBotLastSeenVersion": 28,
-      "notifications/channelCommentsLevel": 24,
-      "notifications/channelsEnabled": 23,
-      "notifications/muteInCalls": 26,
-      "notifications/notificationSilentMode": 19,
-      "notifications/p2gEnabled": 21,
-      "notifications/p2gRepliesOnly": 22,
-      "notifications/p2pEnabled": 20,
-      "notifications/textVisible": 25,
-      "reactions/usageBackup": 29,
-      "statistic/statisticPresenceOfflineContactClosedCounter": 16,
-      "statistic/statisticPresenceOfflineContactOpenedCounter": 15,
-      "statistic/statisticPresenceOfflineStrangerClosedCounter": 18,
-      "statistic/statisticPresenceOfflineStrangerOpenedCounter": 17,
-      "statistic/statisticPresenceOnlineContactClosedCounter": 12,
-      "statistic/statisticPresenceOnlineContactOpenedCounter": 11,
-      "statistic/statisticPresenceOnlineStrangerClosedCounter": 14,
-      "statistic/statisticPresenceOnlineStrangerOpenedCounter": 13,
-      "userAppearance/messageFontSize": 27,
+      "channelTools/channelHubBotLastSeenVersion": 30,
+      "notifications/channelCommentsLevel": 26,
+      "notifications/channelsEnabled": 25,
+      "notifications/muteInCalls": 28,
+      "notifications/notificationSilentMode": 21,
+      "notifications/p2gEnabled": 23,
+      "notifications/p2gRepliesOnly": 24,
+      "notifications/p2pEnabled": 22,
+      "notifications/textVisible": 27,
+      "reactions/usageBackup": 31,
+      "statistic/statisticPresenceOfflineContactClosedCounter": 18,
+      "statistic/statisticPresenceOfflineContactOpenedCounter": 17,
+      "statistic/statisticPresenceOfflineStrangerClosedCounter": 20,
+      "statistic/statisticPresenceOfflineStrangerOpenedCounter": 19,
+      "statistic/statisticPresenceOnlineContactClosedCounter": 14,
+      "statistic/statisticPresenceOnlineContactOpenedCounter": 13,
+      "statistic/statisticPresenceOnlineStrangerClosedCounter": 16,
+      "statistic/statisticPresenceOnlineStrangerOpenedCounter": 15,
+      "userAppearance/messageFontSize": 29,
       "userSettings/chatInvite": 2,
       "userSettings/contentLevelAccess": 7,
       "userSettings/familyProtection": 8,
@@ -61728,8 +61893,10 @@
       "userSettings/incomingCall": 1,
       "userSettings/phoneNumberPrivacy": 9,
       "userSettings/pushNewContacts": 10,
+      "userSettings/returnChatsFromArchive": 12,
       "userSettings/safeMode": 4,
       "userSettings/searchByPhone": 5,
+      "userSettings/showArchiveInChatList": 11,
       "userSettings/showReadmark": 0,
       "userSettings/unsafeFilesAlert": 6
     }
@@ -61744,7 +61911,9 @@
     "notifications/p2pEnabled": true,
     "notifications/textVisible": true,
     "userSettings/pushNewContacts": false,
-    "userSettings/safeMode": false
+    "userSettings/returnChatsFromArchive": false,
+    "userSettings/safeMode": false,
+    "userSettings/showArchiveInChatList": true
   },
   "discriminators": {
     "Api::OneMe::Types::BaseAttachment": {
