@@ -1,4 +1,5 @@
 {
+  "additional_base_url": "messaging-platform.org",
   "allow_message_text_with_files": false,
   "api_fallback_url": "https://r-push.org/desktop/healthcheck.json",
   "api_version_uint": 11,
