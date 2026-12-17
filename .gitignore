@@ -4,6 +4,7 @@ build/
 dist/
 wheels/
 *.egg-info
+dumper_rust_bin
 
 # Python
 __pycache__/

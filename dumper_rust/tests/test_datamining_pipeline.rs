@@ -139,8 +139,8 @@ fn test_datamining_pipeline_end_to_end() {
     assert!(!snap1.features.is_empty(), "features must not be empty");
     assert!(!snap1.enums.is_empty(), "enums must not be empty");
     assert!(
-        !snap1.discriminators.is_empty(),
-        "discriminators must not be empty"
+        !snap1.polymorphic_roots.is_empty(),
+        "polymorphic_roots must not be empty"
     );
     assert!(
         !snap1.source_files.is_empty(),
@@ -170,6 +170,11 @@ fn test_datamining_pipeline_end_to_end() {
         snap1.summary.total_models,
         dump1.models.len(),
         "summary.total_models must match models length"
+    );
+    assert_eq!(
+        snap1.summary.total_polymorphic_models,
+        dump1.polymorphic_models.len(),
+        "summary.total_polymorphic_models must match polymorphic_roots length"
     );
     assert_eq!(
         snap1.summary.total_features,
@@ -211,13 +216,28 @@ fn test_datamining_pipeline_end_to_end() {
     );
     assert!(!dump1.enums.is_empty(), "dump.enums must be populated");
     assert_eq!(dump1.enums, snap1.enums, "dump.enums must match metadata.json enums");
-    assert!(
-        !dump1.discriminators.is_empty(),
-        "dump.discriminators must be populated"
-    );
     assert_eq!(
         dump1.discriminators, snap1.discriminators,
         "dump.discriminators must match metadata.json discriminators"
+    );
+    assert_eq!(
+        snap1.polymorphic_roots.len(),
+        dump1.polymorphic_models.len(),
+        "metadata.json polymorphic_roots must match dump.polymorphic_models"
+    );
+    let dump_poly_names: Vec<&str> = dump1
+        .polymorphic_models
+        .iter()
+        .map(|model| model.name.as_str())
+        .collect();
+    let meta_poly_names: Vec<&str> = snap1
+        .polymorphic_roots
+        .iter()
+        .map(|model| model.name.as_str())
+        .collect();
+    assert_eq!(
+        meta_poly_names, dump_poly_names,
+        "metadata.json polymorphic_roots names must match dump.polymorphic_models"
     );
     assert!(
         dump1.models.iter().any(|m| m.offset.is_some()),

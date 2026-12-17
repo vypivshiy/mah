@@ -27,6 +27,8 @@ pub struct MetadataSummary {
     pub total_packets: usize,
     pub total_events: usize,
     pub total_models: usize,
+    #[serde(default)]
+    pub total_polymorphic_models: usize,
     pub total_features: usize,
     pub total_source_files: usize,
     pub total_log_templates: usize,
@@ -43,6 +45,29 @@ pub struct MetadataPacketEntry {
     pub handler: Option<PacketHandlerInfo>,
 }
 
+/// Compact metadata for a discovered polymorphic root.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct MetadataPolymorphicDiscriminator {
+    pub field: String,
+    #[serde(rename = "type")]
+    pub r#type: String,
+}
+
+/// Compact metadata catalog entry for a discovered polymorphic root.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct MetadataPolymorphicRootEntry {
+    pub name: String,
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub ident: String,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub root_sources: Vec<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub discriminator: Option<MetadataPolymorphicDiscriminator>,
+    pub base_field_count: usize,
+    pub variant_count: usize,
+    pub rtti_subclass_count: usize,
+}
+
 /// Canonical, diff-optimized metadata snapshot aggregating all datamined entities.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct MetadataSnapshot {
@@ -54,6 +79,8 @@ pub struct MetadataSnapshot {
     #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
     pub user_settings_defaults: BTreeMap<String, serde_json::Value>,
     pub discriminators: BTreeMap<String, BTreeMap<String, String>>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub polymorphic_roots: Vec<MetadataPolymorphicRootEntry>,
     pub packets_catalog: Vec<MetadataPacketEntry>,
     pub source_files: Vec<String>,
     pub log_templates: Vec<String>,
@@ -116,6 +143,8 @@ pub fn build_metadata_snapshot(
         build_discriminator_catalog(&dump.polymorphic_models)
     };
 
+    let polymorphic_roots = build_polymorphic_roots_catalog(dump);
+
     // 4. Logger callsites, source files, log templates, packets catalog
     let logger_res = LoggerAnalyzer::analyze(pe, rtti, scanner)?;
     let mut source_files = logger_res.source_files;
@@ -165,6 +194,7 @@ pub fn build_metadata_snapshot(
         total_packets: packets_catalog.len(),
         total_events: dump.events.len(),
         total_models: dump.models.len(),
+        total_polymorphic_models: polymorphic_roots.len(),
         total_features: features.len(),
         total_source_files: source_files.len(),
         total_log_templates: log_templates.len(),
@@ -217,10 +247,35 @@ pub fn build_metadata_snapshot(
         enums,
         user_settings_defaults,
         discriminators,
+        polymorphic_roots,
         packets_catalog,
         source_files,
         log_templates,
     })
+}
+
+fn build_polymorphic_roots_catalog(dump: &DumpResult) -> Vec<MetadataPolymorphicRootEntry> {
+    let mut roots: Vec<_> = dump
+        .polymorphic_models
+        .iter()
+        .map(|root| MetadataPolymorphicRootEntry {
+            name: root.name.clone(),
+            ident: root.ident.clone(),
+            root_sources: root.root_sources.clone(),
+            discriminator: root
+                .discriminator
+                .as_ref()
+                .map(|discriminator| MetadataPolymorphicDiscriminator {
+                    field: discriminator.field.clone(),
+                    r#type: discriminator.r#type.clone(),
+                }),
+            base_field_count: root.base.fields.len(),
+            variant_count: root.variants.len(),
+            rtti_subclass_count: root.rtti_subclasses.len(),
+        })
+        .collect();
+    roots.sort_by(|a, b| a.name.cmp(&b.name));
+    roots
 }
 
 /// Formats a `MetadataSnapshot` into a pretty-printed JSON string with 2-space indentation and trailing newline.
@@ -276,6 +331,7 @@ mod tests {
                 total_packets: 1,
                 total_events: 0,
                 total_models: 0,
+                total_polymorphic_models: 1,
                 total_features: 1,
                 total_source_files: 1,
                 total_log_templates: 1,
@@ -291,6 +347,18 @@ mod tests {
                 "BaseModel".to_string(),
                 BTreeMap::from([("TAG".to_string(), "DerivedModel".to_string())]),
             )]),
+            polymorphic_roots: vec![MetadataPolymorphicRootEntry {
+                name: "BaseModel".to_string(),
+                ident: "BaseModel".to_string(),
+                root_sources: vec!["protocol_field".to_string()],
+                discriminator: Some(MetadataPolymorphicDiscriminator {
+                    field: "_type".to_string(),
+                    r#type: "std::string".to_string(),
+                }),
+                base_field_count: 2,
+                variant_count: 1,
+                rtti_subclass_count: 3,
+            }],
             packets_catalog: vec![MetadataPacketEntry {
                 opcode: 10,
                 name: "TestPacket".to_string(),
@@ -313,6 +381,8 @@ mod tests {
         assert_eq!(val["meta"]["app_version"], "1.2.3");
         assert_eq!(val["meta"]["build_number"], 456);
         assert_eq!(val["summary"]["total_packets"], 1);
+        assert_eq!(val["summary"]["total_polymorphic_models"], 1);
+        assert_eq!(val["polymorphic_roots"][0]["name"], "BaseModel");
 
         // Invariant: without with_rva, neither "rva" nor "offset" keys appear anywhere
         assert!(!contains_key_recursive(&val, "rva"));
@@ -331,6 +401,7 @@ mod tests {
                 total_packets: 1,
                 total_events: 0,
                 total_models: 0,
+                total_polymorphic_models: 0,
                 total_features: 0,
                 total_source_files: 0,
                 total_log_templates: 0,
@@ -340,6 +411,7 @@ mod tests {
             enums: BTreeMap::new(),
             user_settings_defaults: BTreeMap::new(),
             discriminators: BTreeMap::new(),
+            polymorphic_roots: Vec::new(),
             packets_catalog: vec![MetadataPacketEntry {
                 opcode: 10,
                 name: "TestPacket".to_string(),
@@ -371,6 +443,7 @@ mod tests {
                 total_packets: 0,
                 total_events: 0,
                 total_models: 0,
+                total_polymorphic_models: 0,
                 total_features: 0,
                 total_source_files: 0,
                 total_log_templates: 0,
@@ -380,6 +453,7 @@ mod tests {
             enums: BTreeMap::new(),
             user_settings_defaults: BTreeMap::new(),
             discriminators: BTreeMap::new(),
+            polymorphic_roots: Vec::new(),
             packets_catalog: Vec::new(),
             source_files: Vec::new(),
             log_templates: Vec::new(),

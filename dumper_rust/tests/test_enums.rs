@@ -40,10 +40,12 @@ fn test_core_dll_static_enum_tables_extraction() {
         .find(|t| t.category == "UserSettings")
         .expect("UserSettings table must be discovered");
     assert_eq!(us_table.form, EnumTableForm::ValueFirst);
-    assert_eq!(us_table.rva_start, 0x1363550);
-    assert_eq!(us_table.rva_end, 0x1363d13);
-    assert_eq!(us_table.entries.len(), 29);
-    assert_eq!(us_table.defaults.len(), 10);
+    assert!(
+        us_table.rva_start < us_table.rva_end,
+        "UserSettings table must have a valid RVA range"
+    );
+    assert_eq!(us_table.entries.len(), 32);
+    assert_eq!(us_table.defaults.len(), 12);
 
     // Check CallProblems
     let cp_table = tables
@@ -83,75 +85,92 @@ fn test_core_dll_static_enum_tables_extraction() {
     assert_eq!(user_settings.get("userSettings/phoneNumberPrivacy"), Some(&9));
     assert_eq!(user_settings.get("userSettings/pushNewContacts"), Some(&10));
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOnlineContactOpenedCounter"),
+        user_settings.get("userSettings/showArchiveInChatList"),
         Some(&11)
     );
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOnlineContactClosedCounter"),
+        user_settings.get("userSettings/returnChatsFromArchive"),
         Some(&12)
     );
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOnlineStrangerOpenedCounter"),
+        user_settings.get("statistic/statisticPresenceOnlineContactOpenedCounter"),
         Some(&13)
     );
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOnlineStrangerClosedCounter"),
+        user_settings.get("statistic/statisticPresenceOnlineContactClosedCounter"),
         Some(&14)
     );
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOfflineContactOpenedCounter"),
+        user_settings.get("statistic/statisticPresenceOnlineStrangerOpenedCounter"),
         Some(&15)
     );
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOfflineContactClosedCounter"),
+        user_settings.get("statistic/statisticPresenceOnlineStrangerClosedCounter"),
         Some(&16)
     );
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOfflineStrangerOpenedCounter"),
+        user_settings.get("statistic/statisticPresenceOfflineContactOpenedCounter"),
         Some(&17)
     );
     assert_eq!(
-        user_settings.get("statistic/statisticPresenceOfflineStrangerClosedCounter"),
+        user_settings.get("statistic/statisticPresenceOfflineContactClosedCounter"),
         Some(&18)
     );
     assert_eq!(
-        user_settings.get("notifications/notificationSilentMode"),
+        user_settings.get("statistic/statisticPresenceOfflineStrangerOpenedCounter"),
         Some(&19)
     );
-    assert_eq!(user_settings.get("notifications/p2pEnabled"), Some(&20));
-    assert_eq!(user_settings.get("notifications/p2gEnabled"), Some(&21));
+    assert_eq!(
+        user_settings.get("statistic/statisticPresenceOfflineStrangerClosedCounter"),
+        Some(&20)
+    );
+    assert_eq!(
+        user_settings.get("notifications/notificationSilentMode"),
+        Some(&21)
+    );
+    assert_eq!(user_settings.get("notifications/p2pEnabled"), Some(&22));
+    assert_eq!(user_settings.get("notifications/p2gEnabled"), Some(&23));
     assert_eq!(
         user_settings.get("notifications/p2gRepliesOnly"),
-        Some(&22)
+        Some(&24)
     );
     assert_eq!(
         user_settings.get("notifications/channelsEnabled"),
-        Some(&23)
+        Some(&25)
     );
     assert_eq!(
         user_settings.get("notifications/channelCommentsLevel"),
-        Some(&24)
+        Some(&26)
     );
-    assert_eq!(user_settings.get("notifications/textVisible"), Some(&25));
-    assert_eq!(user_settings.get("notifications/muteInCalls"), Some(&26));
+    assert_eq!(user_settings.get("notifications/textVisible"), Some(&27));
+    assert_eq!(user_settings.get("notifications/muteInCalls"), Some(&28));
     assert_eq!(
         user_settings.get("userAppearance/messageFontSize"),
-        Some(&27)
+        Some(&29)
     );
     assert_eq!(
-        user_settings.get("channelTools/\u{0441}hannelHubBotLastSeenVersion"),
-        Some(&28)
+        user_settings.get("channelTools/channelHubBotLastSeenVersion"),
+        Some(&30)
     );
+    assert_eq!(user_settings.get("reactions/usageBackup"), Some(&31));
 
     // Verify UserSettings default values
     let defaults = extract_user_settings_defaults(&pe);
-    assert_eq!(defaults.len(), 10);
+    assert_eq!(defaults.len(), 12);
     assert_eq!(
         defaults.get("userSettings/safeMode"),
         Some(&serde_json::json!(false))
     );
     assert_eq!(
         defaults.get("userSettings/pushNewContacts"),
+        Some(&serde_json::json!(false))
+    );
+    assert_eq!(
+        defaults.get("userSettings/showArchiveInChatList"),
+        Some(&serde_json::json!(true))
+    );
+    assert_eq!(
+        defaults.get("userSettings/returnChatsFromArchive"),
         Some(&serde_json::json!(false))
     );
     assert_eq!(

@@ -12,7 +12,8 @@ pub use config::{
 };
 pub use coordinator::{
     build_metadata_snapshot, emit_metadata_json, format_metadata_json, DataminingCoordinator,
-    MetadataMeta, MetadataPacketEntry, MetadataSnapshot, MetadataSummary,
+    MetadataMeta, MetadataPacketEntry, MetadataPolymorphicDiscriminator,
+    MetadataPolymorphicRootEntry, MetadataSnapshot, MetadataSummary,
 };
 pub use enums::{
     create_buffer_string_resolver, default_categorizer, extract_dynamic_user_settings_table,
