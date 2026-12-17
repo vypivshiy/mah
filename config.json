@@ -49,6 +49,8 @@
   "logger_severity": 1,
   "logs_sending_max_files_count_calls": 2,
   "logs_sending_max_files_count_client": 3,
+  "longtap_drag_delay_interval_ms": 300,
+  "longtap_drag_start_interval_ms": 1000,
   "min_miniapp_height": 631,
   "min_miniapp_width": 388,
   "mouse_press_and_hold_interval_ms": 500,
